@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-11-28T08:48:41+00:00",
+  "generated_at": "2026-11-30T09:44:11+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2611.35167"
+      ],
+      "date": "2026-11-30",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2611.35167"
+      ],
+      "suggested_outline": [
+        "Introduction: The Problem of LLM Failures Beyond Hallucination",
+        "The Miscalibration Hypothesis: A Unified Framework",
+        "Four Facets of Miscalibration: Probabilistic, Semantic, Distributional, Metacognitive",
+        "Why Calibration Matters: Impact on Reliability and Agentic Systems",
+        "Current Evaluation Paradigms vs. Calibration-Centric Metrics",
+        "Training Methods for Preserving Uncertainty and Diversity",
+        "Communicating Model Confidence to Users and Downstream Systems",
+        "Conclusion: Towards More Robust and Trustworthy LLMs"
+      ],
+      "summary": "A new theoretical framework proposes that various common Large Language Model (LLM) failures—such as confident hallucinations, homogenized outputs, and inappropriate refusals—can all be understood as different facets of 'miscalibration'. This paper distinguishes four types of miscalibration (probabilistic, semantic, distributional, metacognitive) and argues that calibration should become a primary evaluation and optimization target, especially in agentic settings where miscalibrated decisions can cascade.",
+      "title": "Unifying LLM Failures: Hallucination, Homogenization, and Refusals as Miscalibration",
+      "why_now": "The arXiv paper introducing this unified framework for LLM miscalibration was published within the last 48 hours, offering a novel and timely perspective on LLM reliability and evaluation."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2611.35225"
+      ],
+      "date": "2026-11-30",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2611.35225"
+      ],
+      "suggested_outline": [
+        "Introduction: The Challenge of AI Text Detection",
+        "Beyond Content: Why Typographic Features Matter",
+        "Introducing SurfacePrint: Features and Methodology",
+        "Performance and Robustness Across LLMs and Domains",
+        "Insights into LLM Training: Pretraining vs. Instruction Tuning",
+        "Practical Applications: Plagiarism, Content Moderation, Origin Verification",
+        "Limitations and Future Directions",
+        "How to Implement and Use SurfacePrint"
+      ],
+      "summary": "Researchers introduce 'SurfacePrint', a novel method for detecting AI-generated text not by its content, but by distinctive surface-level patterns in punctuation, whitespace, and Markdown formatting. This approach uses 97 typographic features combined with a lightweight tree-based classifier, achieving high accuracy (AUROC of 0.983) across 17 LLMs and four domains. The study suggests these patterns are learned during pretraining and strengthened by instruction tuning, offering a robust and efficient detection mechanism.",
+      "title": "SurfacePrint: Detecting LLM-Generated Text via Typographic Fingerprints",
+      "why_now": "The arXiv paper detailing SurfacePrint and its effectiveness was published within the last 48 hours, presenting a new and practical technique for LLM output detection."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2611.34958"
+      ],
+      "date": "2026-11-30",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2611.34958"
+      ],
+      "suggested_outline": [
+        "The Challenge of Agentic Automation in Critical Workflows",
+        "The 'Hot Loop' Problem: Why Direct LLM Control is Risky",
+        "Introducing LeDFTBuddy: An Agentic Monitoring and Build Workflow",
+        "Architecture and Principles: Read-only Tools, Diagnosis, Draft PRs, Human Approval",
+        "Case Study: Self-Healing DFT Workflows Across HPC Centers",
+        "Building a Deterministic Outer Loop: Lessons Learned",
+        "Implementing Safe Agentic Systems: Best Practices and Design Patterns",
+        "Conclusion: Balancing Automation with Reliability and Human Oversight"
+      ],
+      "summary": "A new approach, LeDFTBuddy, demonstrates how to build deterministic self-healing control planes for complex workflows (like High-throughput DFT) by keeping LLM agents out of the 'production hot path'. Instead of direct control, LLM agents monitor workflow states, diagnose incidents, draft fixes (issues/PRs), and route proposed changes through adversarial review and human approval. This strategy allows LLMs to assist in reducing human intervention while mitigating risks of wasting compute or introducing errors.",
+      "title": "Safe Agentic Workflows: Keeping LLMs Out of the 'Hot Loop' for Self-Healing Systems",
+      "why_now": "The arXiv paper describing LeDFTBuddy and its methodology for safer agentic workflows was published within the last 48 hours, offering a timely solution for robust AI automation."
+    },
     {
       "angle": "practical",
       "citations": [
