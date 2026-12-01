@@ -1,6 +1,103 @@
 {
-  "generated_at": "2026-11-30T09:44:11+00:00",
+  "generated_at": "2026-12-01T17:14:41+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2611.37983"
+      ],
+      "date": "2026-12-01",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2611.37983"
+      ],
+      "suggested_outline": [
+        "Introduction: The Need for Observability in Production LLMs",
+        "The Challenge of Live Activation Probing",
+        "Undercurrent: Architecture and Key Features (Inline vs. Asynchronous Probes)",
+        "Use Cases: Detecting Harmful Intent, Bias, and Deception",
+        "Engineering Considerations: Latency, Resource Management, and Safety Fallbacks",
+        "Integrating with Existing LLM Serving Frameworks (vLLM, Hugging Face)",
+        "Conclusion: Towards Safer and More Controllable LLM Deployments"
+      ],
+      "summary": "This post would introduce 'Undercurrent', an open-source library enabling real-time activation probing during live LLM inference. It would delve into the engineering challenges of integrating interpretability tools into production serving engines, discussing how inline and asynchronous probes can detect properties like deception or harmful intent before problematic text is emitted, and how this facilitates dynamic control over model behavior.",
+      "title": "Production-Grade Activation Probing for Real-time LLM Interpretability and Control",
+      "why_now": "The release of 'Undercurrent' (arXiv:2611.37983) addresses a critical gap in LLM deployment: the lack of production-grade tools for real-time interpretability and safety, making this a timely topic for engineers deploying LLMs."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2611.38285"
+      ],
+      "date": "2026-12-01",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2611.38285"
+      ],
+      "suggested_outline": [
+        "Introduction: The Promise and Pitfalls of Sparse Attention",
+        "How Sparse Attention Can Degrade Performance (KV Cache Errors)",
+        "The Role of Next-Token Entropy in Decoding",
+        "SparseRepairer: Architecture and Mechanism (Entropy-Triggered KV Refresh)",
+        "Performance Benchmarks: Accuracy, Latency, and Generation Length",
+        "Implementation Details and Integration Challenges",
+        "Conclusion: Balancing Efficiency and Quality in LLM Inference"
+      ],
+      "summary": "This post would deep dive into the engineering challenge of sparse attention in LLMs, specifically discussing how to maintain accuracy and reduce generation length while benefiting from efficiency gains. It would introduce and analyze 'SparseRepairer', a method that uses next-token entropy to trigger a full KV cache refresh, mitigating errors accumulated during sparse decoding and offering significant performance improvements without sacrificing accuracy.",
+      "title": "Optimizing Sparse Attention: Entropy-Triggered KV Refresh for Efficient LLM Decoding",
+      "why_now": "The introduction of 'SparseRepairer' (arXiv:2611.38285) provides a novel and effective solution to a long-standing trade-off between efficiency and accuracy in sparse attention mechanisms, making it a timely topic for LLM inference optimization."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2611.37980",
+        "https://arxiv.org/abs/2611.38311",
+        "https://arxiv.org/abs/2611.38271"
+      ],
+      "date": "2026-12-01",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2611.37980",
+        "https://arxiv.org/abs/2611.38311",
+        "https://arxiv.org/abs/2611.38271"
+      ],
+      "suggested_outline": [
+        "Introduction: The Hallucination and Context-Ignoring Problem",
+        "Characterizing Belief Revision in LLMs",
+        "Factorized Contrastive Decoding: Amplifying Contextual Signals",
+        "MOLDCAST: Efficient Contradiction Retrieval",
+        "Architecting Systems for Dynamic Knowledge Updates and Conflict Resolution",
+        "Evaluation Metrics for Context-Faithfulness",
+        "Conclusion: Building More Reliable and Grounded LLM Applications"
+      ],
+      "summary": "This post would explore advanced techniques to make LLMs more faithful to provided context and better at handling contradictory information, moving beyond simple RAG. It would cover concepts like belief revision under support withdrawal, factorized contrastive decoding to prevent memorized facts from overriding prompt context, and efficient contradiction retrieval mechanisms. The article would argue for a more robust approach to grounding LLMs in dynamic information.",
+      "title": "Beyond Memorization: Engineering LLMs for Context-Faithfulness and Contradiction Handling",
+      "why_now": "Recent research (arXiv:2611.37980, arXiv:2611.38311, arXiv:2611.38271) highlights ongoing challenges with LLM factual consistency and context adherence, introducing new methods to mitigate these issues, making it highly relevant for improving LLM reliability."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2611.38132"
+      ],
+      "date": "2026-12-01",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2611.38132"
+      ],
+      "suggested_outline": [
+        "Introduction: The Limitations of Fixed Toolsets for LLM Agents",
+        "What is Agent-Oriented Skill Search?",
+        "Skill-Venus: A Framework for Autonomous Skill Acquisition",
+        "Mechanism Design: Query Generation, Skill Inspection, and Loading",
+        "Data Synthesis and Supervision for Skill Search Models",
+        "Impact on Agent Capabilities and Adaptability",
+        "Challenges and Future Directions in Agent Skill Discovery",
+        "Conclusion: Towards More Autonomous and Capable AI Agents"
+      ],
+      "summary": "This post would explore the emerging field of agent-oriented skill search, focusing on frameworks like Skill-Venus that allow LLM agents to autonomously discover, evaluate, and integrate external tools (skills) during task execution. It would discuss the underlying mechanisms for query formulation, candidate skill inspection, and progress-based supervision, highlighting how this paradigm shift improves agent adaptability and problem-solving capabilities.",
+      "title": "Agent-Oriented Skill Search: Empowering LLM Agents with Dynamic Tool Acquisition",
+      "why_now": "The development of frameworks like 'Skill-Venus' (arXiv:2611.38132) addresses a crucial bottleneck in LLM agent development: the ability for agents to dynamically acquire and utilize skills, making this a frontier topic in agentic AI."
+    },
     {
       "angle": "theoretical",
       "citations": [
