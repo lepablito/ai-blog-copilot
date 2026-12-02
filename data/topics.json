@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-01T17:14:41+00:00",
+  "generated_at": "2026-12-02T22:36:45+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.00254"
+      ],
+      "date": "2026-12-02",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.00254"
+      ],
+      "suggested_outline": [
+        "The State of LLM Security Benchmarking",
+        "Methodological Flaws: Static vs. Dynamic Attacks",
+        "The Replication and Judge Validation Crisis",
+        "Practical Guidelines for Rigorous Guardrail Testing"
+      ],
+      "summary": "An extensive audit of 217 papers evaluating jailbreak and prompt injection defenses reveals severe methodological gaps across the literature. Most papers test only static attacks, omit adaptive defenses, fail to validate judge outputs, and rarely report repeated runs, calling standard security benchmarks into question.",
+      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+      "why_now": "Appearing on arXiv on December 2, 2026, this empirical audit provides a timely reality check for engineers deploying LLM guardrails and evaluating security robustness."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.00550"
+      ],
+      "date": "2026-12-02",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.00550"
+      ],
+      "suggested_outline": [
+        "The KV Cache Bottleneck in Long-Context Inference",
+        "Limitations of Training-Free KV Compression",
+        "How Native Compressed Attention Works: Token Anchors and Head Budgets",
+        "Fine-Tuning Strategies and Serving Integration"
+      ],
+      "summary": "As long-context workloads strain serving limits, training-free KV compression methods often degrade model performance. Native Compressed Attention (NCA) introduces a trainable attention mechanism allowing existing models to adapt to chunkwise-compressed KV caches via short fine-tuning, utilizing a learned scorer across tokens and individual head budgets across attention heads.",
+      "title": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+      "why_now": "Published in arXiv on December 2, 2026, it offers a direct engineering solution to the KV cache bottlenecks plaguing agentic and long-context inference serving."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.00779"
+      ],
+      "date": "2026-12-02",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.00779"
+      ],
+      "suggested_outline": [
+        "The Limits of Speed-Optimized Inference Servers",
+        "Architecting the SGLang Quality Checker (QC)",
+        "Zero-Snapshot Rewinding via Prefix Caching",
+        "Evaluating Hallucination Detection vs. Fact Consistency Rules"
+      ],
+      "summary": "Moving quality control from prompt design to the inference server, this paper introduces a server-side Quality Checker implemented in SGLang. Instead of relying purely on generation speed, the server evaluates paragraphs on the fly, performing fast rewinds and rewrites using prefix cache retention without altering core scheduling.",
+      "title": "Dynamic Processing During Generation: Quality Checking and Rewind in the LLM Inference Server",
+      "why_now": "Released on December 2, 2026, this research shifts runtime reliability architecture directly into inference engines like SGLang, a major paradigm shift for production LLM pipelines."
+    },
     {
       "angle": "practical",
       "citations": [
