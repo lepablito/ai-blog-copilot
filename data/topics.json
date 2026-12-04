@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-02T22:36:45+00:00",
+  "generated_at": "2026-12-04T01:55:15+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.02821"
+      ],
+      "date": "2026-12-04",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.02821"
+      ],
+      "suggested_outline": [
+        "The Cost Barrier of Long-Horizon Agent RL",
+        "Architecture of DR-Anything: Synthetic Environment Construction",
+        "Local Retrieval vs. Live Search: Analyzing the 233x Speedup",
+        "Evaluating Sim-to-Real Transfer Across Finance, Science, and General Web"
+      ],
+      "summary": "Training long-horizon deep research agents is bottlenecked by expensive live web search API calls and sparse verification. DR-Anything solves this by co-designing research tasks and simulated search environments grounded in local document collections, reducing search wait times 233-fold while retaining zero sim-to-real performance drop.",
+      "title": "Scaling Deep Research Agent Training via Automated Simulated Environments (DR-Anything)",
+      "why_now": "Released on arXiv on December 3, 2026 (2612.02821), providing a blueprint for practical, cost-effective reinforcement learning loops for autonomous research agents."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.02867"
+      ],
+      "date": "2026-12-04",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.02867"
+      ],
+      "suggested_outline": [
+        "Introduction: The dichotomy between reasoning and non-thinking model weights",
+        "Mechanics of Jacobian Lens and Activation Interventions",
+        "Anatomy of the Intervention: Why early-layer steering produces hundreds of tokens of sustained self-check",
+        "Empirical Results on OlympiadBench and Implications for Inference-Time Control"
+      ],
+      "summary": "Recent work demonstrates that a brief hidden-state activation intervention at a single transformer layer using Jacobian lens directions can force non-thinking model configurations to generate extended reasoning traces. By applying this steer during only the first few decoding steps, models reliably trigger self-checking markers and dramatically improve on OlympiadBench without explicit system prompt modification.",
+      "title": "Jacobian Steering: Inducing Sustained Reasoning in Non-Thinking Transformers via Layer Activation Interventions",
+      "why_now": "Published within the last 48 hours on arXiv (2612.02867), it offers a concrete vector-level method to toggle reasoning modes post-hoc rather than relying entirely on training-time RL."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.02814"
+      ],
+      "date": "2026-12-04",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.02814"
+      ],
+      "suggested_outline": [
+        "The Myopia of Single-Turn Response Optimization",
+        "Adapting Model Predictive Control to Conversational AI",
+        "Components: User Simulators, Preference Oracles, and Value Functions",
+        "Trade-offs in Inference Latency and Conversational Quality"
+      ],
+      "summary": "Standard LLMs optimize individual responses in isolation, ignoring how an answer shapes future user turns. This paper proposes imagined-conversation planning, an inference-time method combining a user simulator and conversation-level value functions to select responses via model predictive control.",
+      "title": "Imagine Before You Answer: Implementing Model Predictive Control for Multi-Turn Dialogue",
+      "why_now": "Published on arXiv on December 3, 2026 (2612.02814), shifting inference optimization from single-turn output scoring to multi-turn trajectory planning."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.02673"
+      ],
+      "date": "2026-12-04",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.02673"
+      ],
+      "suggested_outline": [
+        "The Limitations of Reflection-Only and Behavior-Only Prompt Search",
+        "How DualBO Couples Semantics and Behavior via Gaussian Processes",
+        "Implementation Details and Strategy-Oriented Candidate Generation",
+        "Benchmark Evaluation on MMLU-Pro and HotpotQA"
+      ],
+      "summary": "Black-box prompt optimization often suffers from redundant local rewrites and high uncertainty when using sparse minibatch behavior. DualBO introduces a dual-view Gaussian Process surrogate combining task-grounded correctness vectors with semantic prompt embeddings, significantly outperforming single-view approaches with fewer model calls.",
+      "title": "DualBO: Bridging Semantic Embeddings and Task Behavior for Efficient Black-Box Prompt Optimization",
+      "why_now": "Appeared in arXiv's recent drops (2612.02673), addressing a core engineering headache in prompt engineering automation."
+    },
     {
       "angle": "theoretical",
       "citations": [
