@@ -1,6 +1,69 @@
 {
-  "generated_at": "2026-12-04T01:55:15+00:00",
+  "generated_at": "2026-12-05T08:55:56+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+      ],
+      "date": "2026-12-05",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+      ],
+      "suggested_outline": [
+        "Introduction: The Disconnect Between Formal and Empirical AI Progress",
+        "What is FantasticML? Architecture of an Expert-Verified ML Research Benchmark",
+        "Verification Deficits: Why Empirical ML Lacks Automated Ground Truth",
+        "Agent Behavior: Exploiting Existing Heuristics vs. Genuine Innovation",
+        "Implications for Autonomous AI Research Labs"
+      ],
+      "summary": "While LLMs make superhuman progress in fields with reliable automated verification like math and theoretical CS, they lag in empirical machine learning. This post explores the release of FantasticML—a benchmark of 48 active research tasks—and analyzes why current frontier agents often exploit existing techniques rather than discovering true improvements without rigorous empirical verification frameworks.",
+      "title": "Why Frontier ML Agents Struggle with Empirical Research: Lessons from FantasticML",
+      "why_now": "Published today (December 5, 2026) by BAIR, highlighting critical bottlenecks in automated AI research and benchmark verification."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
+      ],
+      "date": "2026-12-05",
+      "estimated_effort": "large",
+      "sources": [
+        "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
+      ],
+      "suggested_outline": [
+        "Beyond Simple Coding Benchmarks: Introducing FrontierCS 2",
+        "Test Harness Design: 5-Hour Budgets, Development Workloads, and Hidden Suites",
+        "Model Performance Breakdown: Opus 5.5 vs. Gemini 4 Carbon/Argon",
+        "Where Agents Fail: Cryptography, MLSys, and Complex State Management",
+        "Engineering Takeaways for Integrating Autonomous Coding Agents"
+      ],
+      "summary": "FrontierCS 2 challenges coding and systems agents by removing core contributions from published papers across 13 computer science domains and demanding they rewrite code that outperforms the original authors. We examine how top models like Claude Opus 5.5 and Gemini 4 handle complex systems engineering, databases, and HPC workloads under strict time and validation constraints.",
+      "title": "Deleting the Paper, Beating the Authors: Evaluating Coding Agents on FrontierCS 2",
+      "why_now": "Released by BAIR within the past 48 hours as a premier benchmark for real-world software engineering and systems agent evaluation."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://huggingface.co/blog/allenai/molmo3"
+      ],
+      "date": "2026-12-05",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://huggingface.co/blog/allenai/molmo3"
+      ],
+      "suggested_outline": [
+        "The Limitations of 2D Image Grounding in Spatial Workflows",
+        "Inside Molmo 3: Architecture for Native 3D Understanding",
+        "Data Pipelines and Grounding Mechanics",
+        "Integrating Open VLMs into Edge Robotics and Spatial Applications",
+        "Performance and Latency Benchmarks"
+      ],
+      "summary": "Recent open vision-language model releases like Molmo 3 introduce native 3D grounding and spatial understanding. This post breaks down the technical architecture required to transition VLM perception from 2D pixel spaces to true 3D scene understanding and how engineers can leverage these capabilities for edge robotics and spatial computing applications.",
+      "title": "Bringing 3D Understanding and Grounding to Vision-Language Models: Inside Molmo 3",
+      "why_now": "AllenAI's release of Molmo 3 on Hugging Face dropped right at the start of this evaluation window, expanding open VLM capabilities into 3D domains."
+    },
     {
       "angle": "practical",
       "citations": [
