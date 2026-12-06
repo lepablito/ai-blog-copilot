@@ -1,6 +1,67 @@
 {
-  "generated_at": "2026-12-05T08:55:56+00:00",
+  "generated_at": "2026-12-06T08:41:56+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+      ],
+      "date": "2026-12-06",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+      ],
+      "suggested_outline": [
+        "The Verification Gap in AI Research",
+        "Formal vs. Empirical Progress: Math vs. Machine Learning",
+        "Inside FantasticML: Benchmarking at the Active Frontier",
+        "What Agents Actually Do: Recombination Over Invention",
+        "Implications for Autonomous R&D Loops"
+      ],
+      "summary": "While LLMs make superhuman progress in fields with reliable automated verification like math and computer science, they stall in empirical machine learning. A new expert-verified benchmark (FantasticML) demonstrates that current agents mostly recombine existing techniques without non-trivial improvements because empirical ML lacks trustworthy automated verification of progress.",
+      "title": "Verifying Empirical ML Research vs. Formal Proofs: Why Frontier Agents Stall on Practical ML",
+      "why_now": "Published on the BAIR blog on December 5, 2026, coinciding with the NeurIPS 2026 conference."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://github.com/Dev-qvinfor/BloatTokenizer32K"
+      ],
+      "date": "2026-12-06",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://github.com/Dev-qvinfor/BloatTokenizer32K"
+      ],
+      "suggested_outline": [
+        "The Tokenizer Bottleneck in LLM Inference",
+        "Compressing Like GPT-4 with Small Vocabulary Sizes",
+        "Memory vs. Compression Efficiency Tradeoffs",
+        "Implementing and Benchmarking Custom Tokenizers"
+      ],
+      "summary": "An analysis of BloatTokenizer32K, a project matching GPT-4's 100k tokenizer compression efficiency using a constrained 32k vocabulary. This post explores the tradeoffs between vocabulary size, memory footprint, and tokenization efficiency for resource-constrained inference.",
+      "title": "Matching GPT-4 Tokenizer Compression with Compact Vocabularies",
+      "why_now": "Appeared on Hacker News on December 6, 2026."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+      ],
+      "date": "2026-12-06",
+      "estimated_effort": "small",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+      ],
+      "suggested_outline": [
+        "Introduction to Datasette Agent and Local SQLite Workflows",
+        "Architecture of Database-Centric AI Assistants",
+        "Integrating Dynamic Charting and Visual Annotations",
+        "Practical Deployment Patterns for Local Data Exploration"
+      ],
+      "summary": "Exploring the architecture of Datasette Agent, an AI assistant built specifically for analyzing tabular data inside SQLite databases with integrated charting and chart annotations. This post breaks down how combining local database tools with LLM function-calling creates robust data analysis workflows.",
+      "title": "Building Local SQLite-Driven AI Assistants with Datasette Agent",
+      "why_now": "Released as part of Simon Willison's Datasette Advent calendar on December 5, 2026."
+    },
     {
       "angle": "theoretical",
       "citations": [
