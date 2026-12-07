@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-06T08:41:56+00:00",
+  "generated_at": "2026-12-07T09:41:12+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://github.com/MiniMax-AI/MFlashKV"
+      ],
+      "date": "2026-12-07",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://github.com/MiniMax-AI/MFlashKV"
+      ],
+      "suggested_outline": [
+        "The Long-Context Memory Wall",
+        "How MFlashKV Implements Sparse Attention Offloading",
+        "Benchmarking NVMe vs. VRAM Latency Penalties",
+        "Production Considerations and Failure Modes"
+      ],
+      "summary": "Examines MiniMax's MFlashKV approach for offloading sparse attention KV caches to local SSDs, evaluating the IOPS bottlenecks, cache eviction strategies, and memory bandwidth tradeoffs for running long-context models on consumer or single-node hardware.",
+      "title": "Sparse Attention Offload to SSD: Analyzing MiniMax's MFlashKV",
+      "why_now": "Published in the last 48 hours, MFlashKV addresses the core hardware constraint of long-context LLM inference by pushing sparse KV-cache blocks directly to NVMe storage."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://paolino.me/takt/"
+      ],
+      "date": "2026-12-07",
+      "estimated_effort": "small",
+      "sources": [
+        "https://paolino.me/takt/"
+      ],
+      "suggested_outline": [
+        "Shifting the Bottleneck from Model to Runtime",
+        "State Isolation and Sandbox Overhead in Agent Loops",
+        "Designing Ephemeral Execution Layers for High-Frequency Feedback",
+        "What This Means for Tool-Calling Architecture"
+      ],
+      "summary": "Explores the thesis that the limitation of autonomous software engineering agents is no longer the foundational model's reasoning capability, but the constrained, un-mocked, and slow execution runtimes they interact with during testing and debugging loops.",
+      "title": "Coding Agents Aren't the Bottleneck: Evaluating Execution Environments",
+      "why_now": "Recent architectural discussions highlight that agent throughput depends heavily on fast sandbox creation and deterministic execution environments rather than raw token generation speed."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://github.com/digbijoylabs/double-charge-bench"
+      ],
+      "date": "2026-12-07",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://github.com/digbijoylabs/double-charge-bench"
+      ],
+      "suggested_outline": [
+        "The Anatomy of Agentic Double-Charges",
+        "How Retries and Timeouts Fail in Tool-Calling LLMs",
+        "Implementing Idempotency Keys and Safe Transaction Wrappers",
+        "Lessons from Double-Charge Bench"
+      ],
+      "summary": "Looks into 'Double-Charge Bench', a specialized benchmark designed to test whether autonomous AI agents issue duplicate or erroneous high-value financial transactions when facing HTTP 500 errors or timeout states.",
+      "title": "Benchmarking Agentic Financial Risks: Insights from Double-Charge Bench",
+      "why_now": "Released in the last 48 hours, it targets a critical enterprise engineering problem: idempotent API handling and state recovery in autonomous agent tool execution."
+    },
     {
       "angle": "theoretical",
       "citations": [
