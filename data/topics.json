@@ -1,6 +1,65 @@
 {
-  "generated_at": "2026-12-07T09:41:12+00:00",
+  "generated_at": "2026-12-08T11:46:53+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.08358"
+      ],
+      "date": "2026-12-08",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.08358"
+      ],
+      "suggested_outline": [
+        "Probing Information Flow in VLMs",
+        "Activation Patching: Early vs. Late Layers",
+        "Redundant Visual Evidence Streams",
+        "Implications for VLM Architecture Design"
+      ],
+      "summary": "A deep dive into recent interpretability findings on vision-language models like Qwen2.5-VL and Janus-Pro using activation patching. The research reveals a clear distinction between sufficiency in early layers and necessity in later layers, driven by redundant visual evidence streams.",
+      "title": "Sufficient Before Necessary: Understanding Visual Pathways in Vision-Language Models",
+      "why_now": "Released in the latest preprint cycle, shedding light on internal VLM mechanics through rigorous activation patching."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.08326"
+      ],
+      "date": "2026-12-08",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.08326"
+      ],
+      "suggested_outline": [
+        "The Limits of Direct Generation",
+        "Architecture of Programmatic Inference",
+        "Training Program Generators via GRPO",
+        "Benchmarking Reliability and Error Localization"
+      ],
+      "summary": "Instead of treating inference as a single-turn answer generation task, Programmatic Inference compiles natural-language requests into executable Python programs that perform deterministic operations alongside language-model calls. This post breaks down how combining SFT and GRPO enables self-verifying program synthesis for LLMs.",
+      "title": "Programmatic Inference: Compiling LLM Requests into Self-Verifying Programs",
+      "why_now": "Appeared in recent literature as an alternative paradigm to standard reasoning traces, improving instruction-following benchmarks."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.08318"
+      ],
+      "date": "2026-12-08",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.08318"
+      ],
+      "suggested_outline": [
+        "The Cost of Agentic Skill Search",
+        "Comparing Simple Rewriters to Multi-Step Optimization",
+        "Practical Recommendations for Agentic Workflow Design"
+      ],
+      "summary": "Recent empirical work evaluates whether sophisticated agentic skill optimizers outperform simpler text-rewriting approaches for coding agents. The findings demonstrate that simple rewriters often surpass multi-step agentic search and suggest practical guidelines for when to bypass complex optimization loops.",
+      "title": "Do Agents Need Optimized Skills? Lessons from Simple Rewriting vs. Agentic Search",
+      "why_now": "Published in the latest arXiv batch, providing fresh quantitative evidence on coding agent tuning overhead."
+    },
     {
       "angle": "practical",
       "citations": [
