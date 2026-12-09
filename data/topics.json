@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-08T11:46:53+00:00",
+  "generated_at": "2026-12-09T12:34:17+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.11852"
+      ],
+      "date": "2026-12-09",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.11852"
+      ],
+      "suggested_outline": [
+        "The Myth of Independent Reasoning Steps",
+        "Quantifying Error Propagation with AR(1) Frameworks",
+        "Why Final Answers Survive Corrupted Intermediate Steps",
+        "Implications for Process Reward Models and Test-Time Compute"
+      ],
+      "summary": "Chain-of-thought prompting assumes each step builds cleanly on the prior one, but new empirical analysis reveals that errors in reasoning chains are self-exciting. Using an AR(1) autoregressive framework across multiple architectures and human-annotated data, the paper shows that a single corrupted step increases downstream error rates by 1.4x to 3.0x, yet surprisingly 75% to 95% of injected chains still reach the correct final answer.",
+      "title": "Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning",
+      "why_now": "Published December 9, 2026, challenging fundamental assumptions about error propagation and debugging in LLM reasoning chains."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.11744"
+      ],
+      "date": "2026-12-09",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.11744"
+      ],
+      "suggested_outline": [
+        "The Hidden Costs of Generative Routing and Tool Calls",
+        "Discriminative vs. Generative Decision Primitives",
+        "Benchmarking Performance, Cost, and Latency",
+        "Architecting Hybrid Workflows: When to Switch from LLM to Scoring Models"
+      ],
+      "summary": "Large language models handle intermediate agent steps like tool selection and safety filtering by generating text and parsing it back, incurring high latency and token costs. A new paper ('Where Decisions End and Generation Begins') introduces MedDecisionBench and evaluates general discriminative decision models (Jev) against frontier LLMs, showing equal or superior performance at a fraction of the cost and latency by scoring options in a single forward pass.",
+      "title": "Replacing LLM Generative Decision Steps with Discriminative Models",
+      "why_now": "Published December 9, 2026, offering a direct paradigm shift away from bloated generative agents for classification and routing decisions."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.11742"
+      ],
+      "date": "2026-12-09",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.11742"
+      ],
+      "suggested_outline": [
+        "The Latency and Privacy Trade-offs of Cloud Moderation APIs",
+        "Normalization and Obfuscation Defenses (Handling Base64 and Character Swaps)",
+        "Building a Local 33M-Parameter Guardrail Pipeline",
+        "Evaluating Recall vs. False-Positive Rates in Production"
+      ],
+      "summary": "Deploying LLMs safely usually requires generative moderation APIs or heavyweight moderator models that introduce hundreds of milliseconds of latency and leak user data to third parties. Reflex-Guard proposes a compact, local guardrail combining prompt preprocessing, a 33M-parameter BGE encoder, and a lightweight binary classifier to achieve high jailbreak recall with minimal latency overhead.",
+      "title": "Low-Latency Guardrails via Dense Semantic Embeddings",
+      "why_now": "Published December 9, 2026, providing an immediately deployable open-source pattern for low-latency security guardrails in production LLM gateways."
+    },
     {
       "angle": "theoretical",
       "citations": [
