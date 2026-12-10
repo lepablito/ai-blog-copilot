@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-09T12:34:17+00:00",
+  "generated_at": "2026-12-10T15:15:07+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.13756"
+      ],
+      "date": "2026-12-10",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.13756"
+      ],
+      "suggested_outline": [
+        "The Myth of Infinite Context Windows in Long-Horizon Agents",
+        "Why Simple Cue-Based Retrieval Fails (Visible vs. Invisible Gaps)",
+        "SeaMem's Scopes and Owner-Based Budgeting Architecture",
+        "Benchmarking against MemoryAgentBench: Accuracy and Token Economy"
+      ],
+      "summary": "Most memory systems for long-horizon agents score below raw long-context reading because they fail to deliver precise records. This paper introduces SeaMem, which organizes intact history into scopes and allocates a structured reading budget, outperforming raw context at half the token cost.",
+      "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory vs Raw Context Windows",
+      "why_now": "Published in the last 48 hours on arXiv (2612.13756), addressing a foundational debate in agentic engineering regarding context windows vs structured memory stores."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.14114"
+      ],
+      "date": "2026-12-10",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.14114"
+      ],
+      "suggested_outline": [
+        "The Trap of Unconstrained Recursive Self-Play",
+        "Defining Constraint Fidelity and Principle Forgetting",
+        "How RGSP Combines Reference Banks with Gradient Projection",
+        "Empirical Results Across MATH and API-Bank Benchmarks"
+      ],
+      "summary": "Recursive self-play allows models to improve through iterative task generation, but models often suffer from 'principle forgetting' where task performance rises while constraint fidelity plummets. Retention-Guided Self-Play (RGSP) uses a reference bank and gradient projection to bound updates and preserve underlying principles.",
+      "title": "Preserving Task Principles in Recursive Self-Play to Prevent Principle Forgetting",
+      "why_now": "Released within the last 48 hours (arXiv:2612.14114), offering an essential technical safeguard for teams exploring autonomous agent improvement loops."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.13980"
+      ],
+      "date": "2026-12-10",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.13980"
+      ],
+      "suggested_outline": [
+        "The Illusion of Reliable Multi-Agent Handoffs",
+        "Case Studies: Self-Messaging Collisions and Context Confusion",
+        "Tracking Workspace Lineage and State Attribution",
+        "Architectural Patterns for Robust Agent Communication Protocols"
+      ],
+      "summary": "An analysis of multi-agent coding handoffs reveals subtle systemic failures—such as agents intercepting their own messages, misinterpreting smoke-test reports as replies, or lacking workspace lineage. The study highlights why delivery success does not equal semantic alignment in agentic systems.",
+      "title": "Identity and Intent Failures in Multi-Agent Coding Handoffs",
+      "why_now": "Released on arXiv in the last 48 hours (2612.13980), this is crucial reading for engineers building multi-agent software engineering workbenches."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.13750"
+      ],
+      "date": "2026-12-10",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.13750"
+      ],
+      "suggested_outline": [
+        "The Cost of Noisy Enterprise Logs in RAG Pipelines",
+        "Designing the Strict Output Contract for Distillation",
+        "Achieving 96.1% Entity Recall with an 8B Parameter Model",
+        "Measuring Downstream Recall@3 Gains on BM25 and Dense Retrievers"
+      ],
+      "summary": "Enterprise technical support logs are noisy and verbose, degrading downstream retrieval. FineSum distills a 70B teacher into an 8B model constrained by a strict output contract—forcing single sentences, preserved error codes, and zero PII—which substantially improves BM25 retrieval without changing the retriever.",
+      "title": "FineSum: Enterprise Issue Summarization and KB Retrieval via Strict-Contract Distillation",
+      "why_now": "Appeared in the latest arXiv batch (2612.13750), giving LLM engineers an immediate, production-ready recipe for cleaning noisy enterprise corpora."
+    },
     {
       "angle": "theoretical",
       "citations": [
