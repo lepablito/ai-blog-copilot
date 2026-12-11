@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-10T15:15:07+00:00",
+  "generated_at": "2026-12-11T16:16:43+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+      ],
+      "date": "2026-12-11",
+      "estimated_effort": "small",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+      ],
+      "suggested_outline": [
+        "The Scope of the orjson Vulnerabilities in AI Infrastructure",
+        "Affected Dependencies: From vLLM and DSPy to Agent Tooling",
+        "Immediate Remediation: Auditing Lockfiles and Evaluating Forks",
+        "Hardening AI Data Pipelines Against Malformed and Malicious JSON"
+      ],
+      "summary": "Trail of Bits recently disclosed unpatched critical vulnerabilities in orjson, a massively popular PyPI package with over 227 million monthly downloads used extensively across the AI ecosystem—including vLLM, AutoGPT, and DSPy. With the maintainer unresponsive, AI engineers relying on orjson for fast JSON serialization and parsing of untrusted model outputs face acute security exposure, necessitating immediate dependency audits and migration paths like meteorjson.",
+      "title": "Unpatched Critical Vulnerabilities in orjson: Supply Chain Risk for LLM and AI Inference Stacks",
+      "why_now": "Disclosed and analyzed widely across the security and Python community in the last 48 hours."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.15525"
+      ],
+      "date": "2026-12-11",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.15525"
+      ],
+      "suggested_outline": [
+        "The Token Tax of Tool-Based Agent Memory Systems",
+        "How SwiftMem Works: Probing, Tag Enhancement, and Subset Selection",
+        "Evaluating Cost vs. Retention across Standard Agent Benchmarks",
+        "Implementing Plain-Text Memory Protocols in Custom Stacks"
+      ],
+      "summary": "Tool-based memory systems often introduce severe token inflation due to indiscriminate retrieval and bloated memory dumps. SwiftMem introduces a lightweight alternative relying on plain text files, memory probing, tag-based query enhancement, and Adaptive Memory Subset Selection to cut token consumption by up to half without degrading performance. This post breaks down the architecture and evaluates its token-efficiency trade-offs in real-world agent loops.",
+      "title": "SwiftMem: Balancing Token Overhead and Long-Term Retention in LLM Agent Memory",
+      "why_now": "Released on arXiv on December 11, 2026, addressing the persistent pain point of context window bloat in production agent frameworks."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.15508"
+      ],
+      "date": "2026-12-11",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.15508"
+      ],
+      "suggested_outline": [
+        "The Engineering Assumption: Why We Dump Tool Definitions Into Context",
+        "Empirical Findings: Eliminating Over-Refusal vs. Failing to Curb Fabrication",
+        "Why Contrastive SFT and DPO Plateau at 4-14% Abstention",
+        "Architectural Mitigations: Runtime Validation and Execution Guards"
+      ],
+      "summary": "Every production tool-calling stack validates names against a registry, assuming that injecting the complete tool list into the context window will prevent hallucination. Testing a deployed drug-discovery agent over a 41-tool registry reveals that while this eliminates false denials (reducing over-refusal from 71% to 0%), it has zero statistically significant impact on tool fabrication (stubbornly remaining at 43-54%). This demonstrates that context-injected tool declarations do not alter the underlying generative bias toward plausible-sounding non-existent tools.",
+      "title": "A List a Model May Read Is Not a Lookup: Why In-Context Tool Registries Fail at De-Fabrication",
+      "why_now": "Published on arXiv within the last 48 hours (Dec 11, 2026), directly challenging standard agentic engineering patterns regarding tool definitions."
+    },
     {
       "angle": "practical",
       "citations": [
