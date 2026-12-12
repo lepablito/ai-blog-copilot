@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-11T16:16:43+00:00",
+  "generated_at": "2026-12-12T15:30:48+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.15908"
+      ],
+      "date": "2026-12-12",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.15908"
+      ],
+      "suggested_outline": [
+        "Defining Weight-Space Programming vs. Traditional Fine-Tuning",
+        "Experimental Setup: Sandboxed Weight Editing Without Gradients",
+        "Results: Success Rates of Installing Specific Behaviors across Model Sizes",
+        "Security Implications for Model Distribution and Inspection Tools"
+      ],
+      "summary": "This post examines arXiv:2612.15908, which investigates whether an AI agent with read/write access to a neural network's weights can directly edit them to introduce specific behavioral biases without gradient training. We will unpack the experimental setup where GPT-6-Astra style agents modified Qwen2.5 weights and discuss what this means for model governance and security.",
+      "title": "Weight-Space Programming: Can Frontier Models Misalign Target Networks Directly?",
+      "why_now": "Released in the latest ArXiv batch, this study opens up urgent discussions around direct weight-space manipulation and model security risks."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.15697"
+      ],
+      "date": "2026-12-12",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.15697"
+      ],
+      "suggested_outline": [
+        "The Context Bottleneck in Current Agent Harnesses",
+        "Architectural Co-Design: Injecting Latent Values and KV Pairs",
+        "Performance Analysis across Retrieval and Reasoning Workloads",
+        "Engineering Implications for Future Agentic Frameworks"
+      ],
+      "summary": "This post would explore arXiv:2612.15697, which introduces Activation Contexts—allowing agent harnesses to dynamically program specialized sub-models that write latent values directly into input-layer embeddings or KV pairs. It argues that moving beyond token-based communication channels allows systems to bypass context-window bloat and information loss during summarization.",
+      "title": "Harness/Model Co-Design via Programmable Latent Context",
+      "why_now": "Published in the last 48 hours, this paper presents a novel architectural paradigm shifting agent harnesses from text-based conversation to direct latent context manipulation."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.15599"
+      ],
+      "date": "2026-12-12",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.15599"
+      ],
+      "suggested_outline": [
+        "The Illusion of Objectivity in LLM Evaluations",
+        "Deconstructing Researcher Degrees of Freedom in Benchmark Pipelines",
+        "Counterfactual Sensitivity: Why Small Design Choices Flip Conclusions",
+        "Best Practices for Resilient, Reproducible AI Evaluation Harnesses"
+      ],
+      "summary": "Drawing from arXiv:2612.15599, this practical engineering post analyzes how seemingly minor researcher degrees of freedom in evaluation design—demonstrated across 46 distinct dimensions in resume screening studies—produce drastically conflicting conclusions. We provide guidance on building robust, perturbation-resistant evaluation pipelines.",
+      "title": "Evaluating Evaluators: Addressing Fragility in Generative AI Benchmark Design",
+      "why_now": "Published within the last 48 hours, this meta-evaluation study provides critical empirical lessons for practitioners designing reliable LLM evaluation suites."
+    },
     {
       "angle": "practical",
       "citations": [
