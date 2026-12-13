@@ -1,6 +1,89 @@
 {
-  "generated_at": "2026-12-12T15:30:48+00:00",
+  "generated_at": "2026-12-13T14:19:37+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+      ],
+      "date": "2026-12-13",
+      "estimated_effort": "small",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+        "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+      ],
+      "suggested_outline": [
+        "Bridging Unstructured LLM Outputs with Strongly Typed GraphQL Schemas",
+        "Architecting Schema-Aware Agent Tools",
+        "Handling Denormalization and Query Errors on the Fly",
+        "Future of Local-First Data Tooling with AI Assistants"
+      ],
+      "summary": "An exploration of how adding natural language agents directly to structured query APIs (like Datasette's new GraphQL and AT Protocol integrations) transforms data exploration. We examine the plugin architecture allowing language models to inspect schema metadata, construct complex queries, and handle malformed data structures autonomously.",
+      "title": "Integrating LLM Agents into Structured Query Interfaces: Datasette Agent and GraphQL",
+      "why_now": "Released as part of Simon Willison's 2026 Advent series over the last 48 hours."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+      ],
+      "date": "2026-12-13",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+      ],
+      "suggested_outline": [
+        "Introduction: The Post-Scaling Law Era of Token Efficiency",
+        "Decoding GPT-6.3 Astra Benchmarks and Token Budgets",
+        "Comparative Analysis: Why Fable 5.2 Uses 50x More Output Tokens for Marginal Gains",
+        "Practical Takeaways for AI Application Engineers Managing API Costs"
+      ],
+      "summary": "Analyzing the architectural and economic implications of GPT-6.3 Astra's release, focusing on its high performance on Terminal-Bench 4.1 at a fraction of the output token consumption compared to rival models like Claude Fable 5.2. We examine how prompt engineering and model design are shifting away from brute-force chain-of-thought token bloating toward highly efficient reasoning loops.",
+      "title": "GPT-6.3 Astra and the Economics of Test-Time Compute vs Token Economy",
+      "why_now": "Released within the last 48 hours by OpenAI as their late-2026 flagship model, sparking immediate cost-efficiency debates across the engineering community."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+      ],
+      "date": "2026-12-13",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+      ],
+      "suggested_outline": [
+        "Introduction: The Global Feedback Loop of Open and Proprietary ML Research",
+        "Tracing Component Origins: Attention Mechanisms, Normalization, and Routing",
+        "Divergence and Convergence in Scaling Strategies",
+        "Implications for Future Architectural Innovation"
+      ],
+      "summary": "A theoretical and historical tracing of architectural components in modern transformer variants, analyzing how design choices traveled freely between Western labs and Chinese research groups to shape current SOTA models.",
+      "title": "Cross-Pollination in LLM Architectures: How US and Chinese Labs Co-Evolved",
+      "why_now": "Published in the last 48 hours by Sebastian Raschka, providing a timely synthesis of global ML research trajectories."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://play.agentflit.com/"
+      ],
+      "date": "2026-12-13",
+      "estimated_effort": "large",
+      "sources": [
+        "https://play.agentflit.com/"
+      ],
+      "suggested_outline": [
+        "The Rise of Agentic Attack Vectors in Modern Enterprise Apps",
+        "Architecting an MCP-Based Adversarial Simulation Sandbox",
+        "Evaluating Frontier Models as Attackers: Findings from DeepSeek, Fable, and Opus",
+        "Defensive Guardrails: Balancing False Positives with Real-Time Agent Blocking"
+      ],
+      "summary": "A deep dive into building rigorous adversarial testbeds where autonomous agents attempt to compromise secure systems via Model Context Protocol (MCP) servers. We look at how engineers can build realistic simulation frameworks to evaluate agent safety, tool-use stability, and session validation under active attack.",
+      "title": "Adversarial Agent Simulation: Building Sandbox Environments for Autonomous Exploitation",
+      "why_now": "Highlighted on Hacker News within the last 48 hours as developers experiment with MCP-based threat simulation tools."
+    },
     {
       "angle": "theoretical",
       "citations": [
