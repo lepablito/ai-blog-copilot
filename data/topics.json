@@ -1,6 +1,69 @@
 {
-  "generated_at": "2026-12-13T14:19:37+00:00",
+  "generated_at": "2026-12-14T15:29:26+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.17474"
+      ],
+      "date": "2026-12-14",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.17474"
+      ],
+      "suggested_outline": [
+        "The Scaling Challenge of Model Context Protocol (MCP) Tool Pools",
+        "Distraction and Failure Modes in Small Open-Weight Agents",
+        "Training-Free Calibration via Lower Confidence Bounds",
+        "Why Retriever Configuration Succeeds While Generation Calibration Fails",
+        "Building Robust Tool-Calling Pipelines for Production Agents"
+      ],
+      "summary": "Exposing large tool pools via Model Context Protocol (MCP) degrades small open-weight LLM performance through distraction and context bloat. We examine a training-free calibration gate that evaluates retrieval configurations using out-of-fold confidence bounds. The research proves that while retrieval-side calibration succeeds, generation-based context assembly calibration fails across granularities, offering a clear roadmap for robust agentic systems.",
+      "title": "Selective Tool-Context Calibration for MCP Agents",
+      "why_now": "Appearing in the latest 48-hour batch, this study addresses the immediate architectural challenges of scaling MCP-based agent deployments with local open-weight models."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.17349"
+      ],
+      "date": "2026-12-14",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.17349"
+      ],
+      "suggested_outline": [
+        "The Blind Spot of Aggregate Quantization Metrics",
+        "Experimental Design: Tasks, Formats, and Architectures",
+        "Factual Consistency vs. Syntactic Well-Formedness Under 4-bit and 2-bit",
+        "Architectural Divergence: Why Qwen and Llama Handle Grammar Differently",
+        "Practical Guidelines for Model Quantization Selection"
+      ],
+      "summary": "Low-precision quantization is standard for efficient LLM deployment, but aggregate metrics like perplexity hide differential degradation across tasks. A new empirical evaluation of AWQ, GPTQ, and GGUF across 92 conditions reveals that factual consistency remains remarkably stable at 4-bit while grammatical well-formedness degrades unpredictably depending on architecture. We dissect these findings to help engineers choose quantization schemes based on specific output requirements.",
+      "title": "Not All Linguistic Capabilities Degrade Equally Under LLM Quantization",
+      "why_now": "Released within the last 48 hours, this paper challenges standard low-precision deployment assumptions by providing fine-grained linguistic degradation analysis across popular open-weight models."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.17470"
+      ],
+      "date": "2026-12-14",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.17470"
+      ],
+      "suggested_outline": [
+        "The Memory Bottleneck of Long-Context KV Caches",
+        "Why Fixed-Budget Eviction Fails Across Diverse Inputs",
+        "How FitKV Works: Query Agreement and Adaptive Budgets",
+        "Benchmark Performance: Accuracy vs. Memory Trade-offs",
+        "Implementation Blueprint for Production Inference Engines"
+      ],
+      "summary": "Static key-value cache eviction keeps a fixed number of tokens for every input, ignoring the wide variance in actual context needs. FitKV solves this by reading how strongly the final prompt queries agree on attention targets, setting an optimized budget per input without training. We examine how this approach preserves accuracy on long-context benchmarks while slashing memory footprints compared to naive fixed budgets.",
+      "title": "FitKV: Dynamic Per-Input KV Cache Budgeting for Long-Context Inference",
+      "why_now": "Published in the last 48 hours, it offers a direct engineering solution to the LLM memory bottleneck during long-context enterprise retrieval tasks."
+    },
     {
       "angle": "practical",
       "citations": [
