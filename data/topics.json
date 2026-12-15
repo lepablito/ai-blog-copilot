@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-14T15:29:26+00:00",
+  "generated_at": "2026-12-15T20:09:23+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.19047"
+      ],
+      "date": "2026-12-15",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.19047"
+      ],
+      "suggested_outline": [
+        "The Fallacy of Spearman Correlation in LLM Evaluation",
+        "Unpacking Copula-Based Dependence Modeling",
+        "Why Top-Performing Models Exhibit Tail Independence",
+        "Actionable Advice: Rethinking Evaluation Pipelines for Frontier Models"
+      ],
+      "summary": "Standard Spearman correlation assumes uniform dependence across model performance tiers. Recent research on Open LLM Leaderboard v2 models shows that benchmark pairs correlating strongly in the bulk exhibit near-zero or reversed ranking agreement among top-performing models due to non-Gaussian copula dependence structures with zero asymptotic tail dependence. This post explores the implications of this benchmark collapse for practitioners selecting frontier models.",
+      "title": "The Correlation Mirage: Why Top-Performing LLMs Break Traditional Benchmark Ranking",
+      "why_now": "Published on arXiv 48 hours ago, this work upends how ML engineers should interpret LLM evaluation leaderboards when moving past the median baseline."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.19049"
+      ],
+      "date": "2026-12-15",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.19049"
+      ],
+      "suggested_outline": [
+        "The Limitations of Standard Audio-LLM Fusion",
+        "Architectural Design: Speech-Encoder + Conformer-Adapter + LLM",
+        "Applying GRPO for Noisy and Conversational Post-Training",
+        "Mitigating Cross-Lingual Gradient Conflicts with Multi-Objective Optimization"
+      ],
+      "summary": "Real-world multilingual and multi-dialect speech recognition requires balancing fine-grained acoustic feature extraction with long-range semantic reasoning. The Hojo-ASR technical report details a six-stage modular training pipeline incorporating GRPO (Group Relative Policy Optimization) and multi-objective optimization to resolve cross-lingual gradient conflicts. This post examines how reinforcement learning post-training can directly boost robustness in speech models.",
+      "title": "Scaling Speech-Encoder + LLM Architectures with Group Relative Policy Optimization",
+      "why_now": "Appeared on arXiv as a fresh technical report outlining state-of-the-art RL post-training applications for audio architectures."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      ],
+      "date": "2026-12-15",
+      "estimated_effort": "large",
+      "sources": [
+        "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      ],
+      "suggested_outline": [
+        "The Challenge of Tabular In-Context Learning for LLMs",
+        "Architecture Overview of the NVIDIA / Kumo-Labs Model",
+        "Handling Mixed-Type Data and Schema Variability",
+        "Building a Tabular Few-Shot Inference Pipeline in Python"
+      ],
+      "summary": "Tabular data has historically resisted in-context learning by transformer-based language models due to structural and schema differences. The new NVIDIA and Kumo-Labs Tabular Language Prediction Model brings true tabular in-context learning to LLMs by adapting language model architectures to row-column semantics. This post breaks down the architectural mechanics of tabular foundation models and how to integrate them into traditional data engineering pipelines.",
+      "title": "Bridging Tabular Data and LLMs: Inside NVIDIA and Kumo-Labs' Tabular Language Prediction Model",
+      "why_now": "Released by Hugging Face and NVIDIA within the last 48 hours, opening up new pathways for unstructured-to-structured modeling workflows."
+    },
     {
       "angle": "practical",
       "citations": [
