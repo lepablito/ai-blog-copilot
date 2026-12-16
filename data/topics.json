@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-15T20:09:23+00:00",
+  "generated_at": "2026-12-16T12:12:44+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.23508"
+      ],
+      "date": "2026-12-16",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.23508"
+      ],
+      "suggested_outline": [
+        "The Fragility of Happy-Path Tool Use",
+        "An Operational Taxonomy of Tool Failures",
+        "Designing Interruption-Aware RL Frameworks",
+        "Evaluating Agentic Recovery Under Perturbations"
+      ],
+      "summary": "Standard tool-use training assumes clean, reliable API outputs, leaving agents vulnerable to malformed responses, timeouts, and content inconsistencies. Introducing TRIAL, a reinforcement learning framework that builds an operational taxonomy of interruptions and jointly learns recovery alongside clean execution.",
+      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "why_now": "Released in the latest arXiv batch (Dec 16, 2026), it fills a critical engineering gap in building robust, production-grade agentic pipelines that can gracefully handle network and tool failures."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.23441"
+      ],
+      "date": "2026-12-16",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.23441"
+      ],
+      "suggested_outline": [
+        "The Token Bloat Problem in Reasoning Models",
+        "Why Naive Length Penalties Fail",
+        "Targeted Reward Shaping: Penalizing Correct Answers Only",
+        "Implementation Checklist for GRPO Training"
+      ],
+      "summary": "A deep dive into how standard reinforcement learning with verifiable rewards (like GRPO) causes models to bloat their reasoning tokens unless explicitly penalized. The recent paper demonstrates that penalizing every token harms performance, whereas selectively penalizing only correct answers cuts output token length by 26% without sacrificing mathematical accuracy.",
+      "title": "Token-Efficient Mathematical Reasoning in GRPO via Correct-Answer Length Penalties",
+      "why_now": "Published in arXiv within the last 48 hours (December 16, 2026), this paper directly addresses the high operational costs of reasoning models by adjusting reward shaping."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.23549"
+      ],
+      "date": "2026-12-16",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.23549"
+      ],
+      "suggested_outline": [
+        "The Local LLM Quantisation Trade-off",
+        "Multilingual Resilience Under GGUF Compression",
+        "Why Lower-Resource Languages Bleed Accuracy First",
+        "Mitigation Strategies for Edge Deployments"
+      ],
+      "summary": "An examination of how 3B-4B parameter models run locally via GGUF format degrade unevenly across languages under low precision (e.g., 4-bit). The findings show that while overall accuracy appears stable, lower-resource languages like Ukrainian suffer a much higher loss of correct answers compared to English at the same quantization level due to margin compression.",
+      "title": "Language-Specific Vulnerabilities in Quantised GGUF Models",
+      "why_now": "This fresh empirical study from December 2026 provides actionable guidance for developers deploying localized open models across multilingual environments."
+    },
     {
       "angle": "theoretical",
       "citations": [
