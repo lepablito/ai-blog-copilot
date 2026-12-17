@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-16T12:12:44+00:00",
+  "generated_at": "2026-12-17T07:01:43+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.25461"
+      ],
+      "date": "2026-12-17",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.25461"
+      ],
+      "suggested_outline": [
+        "The Token Waste Problem in Hybrid Reasoning Models",
+        "How SkipStop Works: Survival Analysis and Self-Distillation",
+        "Implementing Stopping Times with Frozen Teacher Copies",
+        "Evaluation across Code, Math, and Function Calling"
+      ],
+      "summary": "Hybrid reasoning models often generate excessive tokens because existing stopping methods rely on external verifiers or outcome-based reinforcement learning. This paper introduces SkipStop, which treats thinking length as a stopping time and learns it via self-distillation from a frozen teacher copy of the model using cross-entropy, survival loss, and on-policy KL divergences. This enables a model to reduce reasoning generation tokens by 40% without needing domain-specific verifiers.",
+      "title": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+      "why_now": "Published within the last 48 hours, it offers a direct engineering solution for reducing the massive inference latency and token waste of modern reasoning LLMs without expensive reward modeling."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.25716"
+      ],
+      "date": "2026-12-17",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.25716"
+      ],
+      "suggested_outline": [
+        "Why LLM Self-Diagnosis Fails for Small Agent Policies",
+        "Architecture of PinPatch: Executable Procedures + Outcome-Supervised Probes",
+        "Credit Assignment Without Verbalization",
+        "Performance on AgentGym and Multi-Model Robustness"
+      ],
+      "summary": "Small open LLMs struggle with multi-step agent tasks and fail at verbalized self-diagnosis when trying to self-evolve. PinPatch separates policy execution using executable procedures and uses frozen hidden-state probes supervised solely by episode outcomes to credit failures and guide procedure patches. This bypasses the need for model self-diagnosis, allowing small 7B models to outperform expensive prompting baselines and large fine-tuned policies.",
+      "title": "PinPatch: Self-Evolving Agent Procedures That Learn from Failure Without Self-Diagnosis",
+      "why_now": "Released in the latest arXiv batch, it tackles the core bottleneck of autonomous agent self-improvement: unreliable LLM self-critique."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.25673"
+      ],
+      "date": "2026-12-17",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.25673"
+      ],
+      "suggested_outline": [
+        "The Speaker-Dependency Problem in Long-Term Agent Memory",
+        "Benchmarking False Merges with Relative vs. Explicit Wording",
+        "Failure Analysis Across Popular Open-Source Memory Systems",
+        "Architectural Fixes for Context-Bound Extraction"
+      ],
+      "summary": "Conversational memory systems for AI assistants often extract personal facts without properly anchoring relative pronouns like 'my mom', causing cross-contamination of user attributes. A new benchmark across multiple open-source memory frameworks shows that relative wording leads to significant rates of false merges compared to explicit entity references. The findings call for structural changes in how conversational memory graphs handle speaker-dependent context.",
+      "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+      "why_now": "Appeared in recent arXiv publications, highlighting critical state-management flaws in current agent memory architectures that practitioners rely on."
+    },
     {
       "angle": "practical",
       "citations": [
