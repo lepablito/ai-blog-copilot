@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-17T07:01:43+00:00",
+  "generated_at": "2026-12-18T06:25:21+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.27635"
+      ],
+      "date": "2026-12-18",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.27635"
+      ],
+      "suggested_outline": [
+        "The Mathematics of RoPE Shift Invariance",
+        "How Key Quantization Breaks Invariance",
+        "Deriving Spectral Selection Rules and Output Harmonics",
+        "Restoring Invariance via Coordinate-Frame Modifications"
+      ],
+      "summary": "Key quantization in KV caches breaks Rotary Position Embeddings (RoPE) shift invariance, introducing structured harmonic noise into LLM logits. This paper derives spectral selection rules governed by quantizer symmetry, letting engineers predict harmonic migration and phase evolution, and offers a coordinate-frame adjustment to restore shift invariance.",
+      "title": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+      "why_now": "Published in the last 48 hours, this addresses a subtle failure mode in quantized KV cache inference that practitioners running low-bit LLMs frequently encounter as unexplained generation degradation."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.27532"
+      ],
+      "date": "2026-12-18",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.27532"
+      ],
+      "suggested_outline": [
+        "The Problem of Context Bloat in Long-Horizon Agents",
+        "Architectural Design of Penro Loop",
+        "Implementing Multi-Level Summary Directories",
+        "Cost vs. Accuracy Benchmarks on Software Engineering Tasks"
+      ],
+      "summary": "As agent loops progress, continuously growing context windows drive up inference costs and degrade reasoning due to noise. Penro Loop introduces a training-free, autonomous context self-management approach using a multi-level summary directory, reducing token costs by up to 41% while improving task accuracy.",
+      "title": "Penro Loop: Autonomous Context Self-Management in Long-Horizon Agents",
+      "why_now": "Released 48 hours ago, it offers a practical, training-free architectural pattern for production agent loops struggling with KV cache explosion and context pollution."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.27273"
+      ],
+      "date": "2026-12-18",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.27273"
+      ],
+      "suggested_outline": [
+        "The OWA Trap in Graph-Based RAG",
+        "Local Completeness Statements in Technical Corpora",
+        "Designing the CWA Layer in CWAGraph",
+        "Evaluating Retrieval Precision on Closed Domains"
+      ],
+      "summary": "Standard graph-based RAG methods rely on the Open World Assumption (OWA), treating unmentioned relations as unknown rather than false. This fails in technical manuals and regulations where local completeness statements (LCS) define strict boundaries. CWAGraph introduces a CWA layer to correctly retrieve closed-world evidence for question answering.",
+      "title": "CWAGraph: Overcoming Open World Assumption Failures in Graph-Based RAG",
+      "why_now": "Published within the last 48 hours, it solves a fundamental retrieval limitation in enterprise RAG systems operating over closed corpora, legal codes, and technical documentation."
+    },
     {
       "angle": "practical",
       "citations": [
