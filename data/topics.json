@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-18T06:25:21+00:00",
+  "generated_at": "2026-12-19T06:02:07+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://latent.space/p/databricks-unity-ontology/"
+      ],
+      "date": "2026-12-19",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://latent.space/p/databricks-unity-ontology/"
+      ],
+      "suggested_outline": [
+        "Why Standard Vector Search Fails Complex Enterprise Data",
+        "The Role of the Context Layer in Agentic Workflows",
+        "Inside Unity Ontology: Schemas, Relationships, and Metadata Graphs",
+        "Bridging Text-to-SQL Engines (Genie) with Enterprise Semantics",
+        "Design Takeaways for Custom Enterprise RAG Architecture"
+      ],
+      "summary": "A deep dive into Databricks' open-sourcing of Unity Ontology, the architectural context layer powering Genie enterprise agents. We analyze how explicit semantic data governance and ontology mapping solve grounding failures in multi-table enterprise RAG systems.",
+      "title": "The Battle for the Context Layer: Inside Databricks Unity Ontology",
+      "why_now": "Published via Latent Space within the last 48 hours, detailing a pivotal shift in enterprise data governance for autonomous agents."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://huggingface.co/blog/allenai/molmo3-vllm"
+      ],
+      "date": "2026-12-19",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://huggingface.co/blog/allenai/molmo3-vllm"
+      ],
+      "suggested_outline": [
+        "The Evolution of Visual Grounding in Open Multimodal Models",
+        "Integrating Pointing and Segmentation Tokens into vLLM Execution Paths",
+        "Memory Management for High-Resolution Spatial Embeddings",
+        "Step-by-Step Implementation for Custom Molmo 3 Serving Pipelines"
+      ],
+      "summary": "A technical look at the new Hugging Face integration guide for adding advanced segmentation and text-free pointing capabilities into vLLM for Molmo 3. We look at how custom tensor layouts and spatial tokens are handled efficiently in batched serving pipelines.",
+      "title": "Extending vLLM for Multimodal Agents: Adding Segmentation and Text-Free Pointing to Molmo 3",
+      "why_now": "Released on the Hugging Face blog in the last 48 hours, unlocking precise visual grounding for open-weights multimodal inference."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
+      ],
+      "date": "2026-12-19",
+      "estimated_effort": "large",
+      "sources": [
+        "https://git.exil.es/chaos/chaOS-sn-mc-blackwell"
+      ],
+      "suggested_outline": [
+        "The Overhead Problem in Modern GPU Virtualization",
+        "Anatomy of a Ring-0 Rust Unikernel (chaOS)",
+        "Direct PCIe Passthrough & VFIO Without CUDA Runtimes",
+        "Implementing PagedKV Copy-on-Write Prefix Caching at the Kernel Level",
+        "Benchmarking Latency: Standard Linux Guest vs. Bare-Metal Unikernel"
+      ],
+      "summary": "An examination of chaOS, a bare-metal Rust Ring-0 unikernel that interacts directly with NVIDIA Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, kernel module, or CUDA runtime. The post explores how bypassing traditional virtualization layers achieves sub-50ms boot times and novel memory layout optimization for PagedKV prefix caching.",
+      "title": "Bypassing the OS: Running LLM Engines on Bare-Metal Ring-0 Rust via Blackwell VFIO",
+      "why_now": "Released in the past 48 hours on Hacker News, representing an extreme edge in low-latency infrastructure engineering for high-throughput inference."
+    },
     {
       "angle": "theoretical",
       "citations": [
