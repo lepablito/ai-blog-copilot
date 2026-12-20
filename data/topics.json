@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-19T06:02:07+00:00",
+  "generated_at": "2026-12-20T06:01:59+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://latent.space/p/databricks-unity-ontology/"
+      ],
+      "date": "2026-12-20",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://latent.space/p/databricks-unity-ontology/"
+      ],
+      "suggested_outline": [
+        "The Problem of Enterprise Context for LLM Agents",
+        "What is Unity Ontology and How Does It Work?",
+        "Bridging Relational Metadata and Vector Embeddings",
+        "Implications for Enterprise AI Architecture"
+      ],
+      "summary": "Databricks open-sourced Unity Ontology as the context layer for their Genie enterprise agents, highlighting the industry-wide race to standardize enterprise semantic layers. This post breaks down how ontologies function as a structured metadata bridge for LLM reasoning over relational and unstructured data stores.",
+      "title": "The Battle for the Context Layer: Analyzing Databricks Unity Ontology",
+      "why_now": "Databricks' open-sourcing of Unity Ontology dropped over the last 48 hours, fueling discussions on enterprise agent context layers."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+      ],
+      "date": "2026-12-20",
+      "estimated_effort": "large",
+      "sources": [
+        "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+      ],
+      "suggested_outline": [
+        "Anatomy of Looped Transformers vs. Standard Feedforward Layers",
+        "Parameter Efficiency and Depth vs. Width Trade-offs",
+        "Hardware Implications: Running Next-Gen Architectures on Local and Edge Devices",
+        "The Closing Open-Weight Gap"
+      ],
+      "summary": "Recent research roundups highlight the growing prominence of looped transformers and new open-weight models like Qwen4 deployed on hardware accelerators like the DGX Spark. This theoretical and architectural post examines how weight-tying and recurrent computation layers in transformers improve parameter efficiency and long-context capabilities.",
+      "title": "Looped Transformers and the Open-Weight Gap: December 2026 Architectural Shifts",
+      "why_now": "Published in the December 2026 LLM Research Roundup over the last 48 hours."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "date": "2026-12-20",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "suggested_outline": [
+        "What Makes Full-Duplex Different from Turn-Based Chat",
+        "Handling Continuous Video and Audio Ingestion at Scale",
+        "Latency Budgets in Real-Time Multimodal Pipelines",
+        "Building Client Integrations for Live Streams"
+      ],
+      "summary": "With OpenAI's release of GPT-Live-1.2 featuring full-duplex video and audio interaction, developers face new challenges in low-latency multimodal streaming architectures. This technical post dissects the system requirements for handling continuous audio-visual streams alongside low-latency text generation without falling behind the interaction clock.",
+      "title": "Engineering Full-Duplex Multimodal Pipelines: Lessons from GPT-Live-1.2",
+      "why_now": "OpenAI announced GPT-Live-1.2 with full-duplex video capabilities within the past 48 hours."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://openai.com/index/how-we-built-intelligent-ui"
+      ],
+      "date": "2026-12-20",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://openai.com/index/how-we-built-intelligent-ui"
+      ],
+      "suggested_outline": [
+        "The Shift from Static Components to Generative UI",
+        "Server-Side Compilation and Streaming Architecture",
+        "Client Runtime and Platform-Native Renderers",
+        "Security, State Management, and Performance Pitfalls"
+      ],
+      "summary": "OpenAI recently detailed how they built Intelligent UI in ChatGPT using a novel server-side compiler and client runtime architecture to generate platform-native renderers dynamically. This post explores the engineering implications of shifting from static UI component trees to LLM-driven generative component delivery via streaming response formats.",
+      "title": "Architecting Intelligent UIs: Inside OpenAI's Server-Side Compiler and Client Runtime",
+      "why_now": "OpenAI published the engineering deep-dive on how they built Intelligent UI in ChatGPT just 48 hours ago."
+    },
     {
       "angle": "theoretical",
       "citations": [
