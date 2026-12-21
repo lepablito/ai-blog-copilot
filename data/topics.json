@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-20T06:01:59+00:00",
+  "generated_at": "2026-12-21T07:04:34+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.29567"
+      ],
+      "date": "2026-12-21",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.29567"
+      ],
+      "suggested_outline": [
+        "The Inference Throughput Bottleneck in Autoregressive Models",
+        "Limitations of Full Fine-Tuning in AR-to-Diffusion Conversion",
+        "TriAD Architecture: Low-Rank Adapters and Frozen Backbones",
+        "Achieving Tri-Mode Operation (AR, Diffusion, and Self-Speculative Decoding)"
+      ],
+      "summary": "Converting autoregressive models to support parallel diffusion decoding typically requires expensive full fine-tuning. TriAD demonstrates that training switchable low-rank adapters and normalization parameters on a frozen AR backbone enables standard AR generation, standalone diffusion, and self-speculative decoding simultaneously.",
+      "title": "Tri-Mode Autoregressive-Diffusion (TriAD): Low-Rank Adapters for Frozen AR Backbones",
+      "why_now": "Addresses the compute bottleneck of AR decoding using low-rank techniques that practitioners can readily test on existing checkpoints."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.30020"
+      ],
+      "date": "2026-12-21",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.30020"
+      ],
+      "suggested_outline": [
+        "The Multi-Hop Failure Mode of Independent Top-k Retrieval",
+        "How KNIT Uses Entity Graphs for Set-Based Selection",
+        "Implementation Details: Integrating Graph Stages into Existing Pipelines",
+        "Evaluating Chain Completion Gains on Standard Corpora"
+      ],
+      "summary": "Standard RAG pipelines isolate passage relevance and drop crucial multi-hop bridge documents that fall outside the top-k threshold. The KNIT framework addresses this by incorporating corpus entity graphs to select top-k passages as a coherent set rather than independent units, significantly boosting chain completion without retraining the underlying model.",
+      "title": "Fixing Top-k Truncation in RAG with Graph-Guided Set Selection (KNIT)",
+      "why_now": "Published in the last 48 hours, it offers an immediate, training-free engineering solution to a widely experienced production RAG failure mode (multi-hop retrieval fragmentation)."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.30125"
+      ],
+      "date": "2026-12-21",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.30125"
+      ],
+      "suggested_outline": [
+        "Defining Delegated-Authority Underuse (DAU) in Agent Workflows",
+        "Benchmarking DAU Across Popular Commercial and Open Models",
+        "The Delegated Authority Response Controller (DARC) Prompt Pattern",
+        "Implications for Designing Autonomous Agent Guardrails"
+      ],
+      "summary": "LLMs frequently fail to exercise explicitly delegated final decision authority, returning drafts for user approval even when given final say. This paper introduces DelegatedAuthorityBench and shows that simple prompt engineering via the Delegated Authority Response Controller (DARC) dramatically drops error rates.",
+      "title": "Delegated-Authority Underuse: Why LLMs Refuse Final Decision Power",
+      "why_now": "As agentic systems are granted higher autonomy in enterprise workflows, understanding and fixing behavioral refusal patterns like DAU is critical for reliable automation."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.30181"
+      ],
+      "date": "2026-12-21",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.30181"
+      ],
+      "suggested_outline": [
+        "The Problem of Silent Forgetting in Long-Term Memory Compression",
+        "Why Uniform Historical Replay Wastes Training Compute",
+        "Variance-Prioritized Replay (VPR): Mechanics and Implementation",
+        "Measuring Retention Length and Stability in Dialogue Agents"
+      ],
+      "summary": "Reinforcement learning for LLM memory compression often suffers from silent forgetting, where updates make previously answerable historical questions unanswerable without the reward system noticing. MemRetain solves this by introducing Variance-Prioritized Replay, allocating compute budgets to questions whose cross-rollout answer variance actually yields a retention signal.",
+      "title": "Combating Silent Forgetting in LLM Memory Systems via Variance-Prioritized Replay",
+      "why_now": "Long-term conversational memory systems are increasingly deployed in production, making the audit and retention of historical state a pressing engineering concern."
+    },
     {
       "angle": "practical",
       "citations": [
