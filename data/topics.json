@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-21T07:04:34+00:00",
+  "generated_at": "2026-12-22T07:28:36+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+      ],
+      "date": "2026-12-22",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+      ],
+      "suggested_outline": [
+        "The Threat Model: Cosmic Rays and Bitflips in Weight Memory",
+        "How Projection Healing Works at Inference Time",
+        "Mathematical Formulation vs. Redundancy-Based Approaches",
+        "Performance Overhead and Real-World Constraints"
+      ],
+      "summary": "Exploring BAIR's recent research on Projection Healing, a runtime defense mechanism that detects radiation-induced bitflips in model weights and activations at inference time without maintaining redundant copies, increasing system survivability by 2x.",
+      "title": "Radiation-Hardened Neural Networks: Runtime Projection Healing for Edge and Space Deployments",
+      "why_now": "Published in the last 48 hours on the Berkeley AI Research blog, addressing edge and space computing challenges."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://bair.berkeley.edu/blog/2026/12/21/population-serving/"
+      ],
+      "date": "2026-12-22",
+      "estimated_effort": "large",
+      "sources": [
+        "https://bair.berkeley.edu/blog/2026/12/21/population-serving/"
+      ],
+      "suggested_outline": [
+        "The Static Serving Bottleneck",
+        "Architecture of Population Serving: Perturb, Serve, Score, Merge",
+        "Exploration-Exploitation Trade-offs in Inference Populations",
+        "Implementation Challenges in Production Inference Engines"
+      ],
+      "summary": "A deep dive into BAIR's 'Population Serving' concept, where a source model is perturbed with small Gaussian noise to create a population of serving variants that collect live rewards and are periodically merged, turning serving compute into a continuous learning loop.",
+      "title": "Population Serving: Continuously Learning from Inference Compute via Perturbed Model Ensembles",
+      "why_now": "Released right before Christmas, introducing a novel inference-compute architecture paradigm shift."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      ],
+      "date": "2026-12-22",
+      "estimated_effort": "small",
+      "sources": [
+        "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      ],
+      "suggested_outline": [
+        "Benchmark Realities: Claude 5.6 Opus and Sonnet Performance",
+        "The Economics: Lower Cost Per Task vs. Usage Limits",
+        "The Developer Backlash: Pretraining Safeguards and 'Defense Access'",
+        "Adapting Agentic Workflows Under Stricter Model Guardrails"
+      ],
+      "summary": "Analyzing the engineering impact of the Claude 5.6 Opus and Sonnet release—which delivers major capability leaps and cost efficiency—alongside Anthropic's controversial new restrictions blocking research on LLM pretraining and compute multipliers.",
+      "title": "Navigating Anthropic's Claude 5.6 Release and the #DeClaude Pretraining Safeguard Controversy",
+      "why_now": "Released within the last 48 hours, causing massive industry discussion and developer pushback."
+    },
     {
       "angle": "practical",
       "citations": [
