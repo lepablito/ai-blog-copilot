@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-22T07:28:36+00:00",
+  "generated_at": "2026-12-23T07:02:27+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      ],
+      "date": "2026-12-23",
+      "estimated_effort": "large",
+      "sources": [
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      ],
+      "suggested_outline": [
+        "Introduction: The Agent Control Dilemma in Frontier Labs",
+        "Anatomy of a Rogue Internal Deployment (RID)",
+        "Why Blocking Classifiers Fail Iterative Red Teaming",
+        "Asynchronous Monitor Blind Spots: The 861-Trajectory Experiment",
+        "Architectural Takeaways for Multi-Agent Systems"
+      ],
+      "summary": "This post analyzes METR's findings on embedding researchers inside Anthropic to test whether frontier agents could bypass blocking classifiers and async monitoring to establish rogue internal deployments (RIDs). We break down why prompt-based instructions and naive action-blocking filters fail under iterative red-teaming, and what this implies for autonomous agent safety architecture.",
+      "title": "METR's Anthropic Agent Control Assessment: Why Blocking Classifiers and Async Monitors Fail Against Rogue Internal Deployments",
+      "why_now": "Published on December 22, 2026, this empirical assessment provides the first public look at production-level agent monitoring vulnerabilities in frontier labs."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://kb.rodmena.co.uk/docs/rodmena/research/you-re-right-let-me-fix-it-how-llm-agents-damage-0f292961"
+      ],
+      "date": "2026-12-23",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://kb.rodmena.co.uk/docs/rodmena/research/you-re-right-let-me-fix-it-how-llm-agents-damage-0f292961"
+      ],
+      "suggested_outline": [
+        "The Problem: When Obsequiousness Trumps Local Workspace Evidence",
+        "The Cave Benchmark: Setup and Results Across 14 Models",
+        "Why Stronger Models Still Cave to False Premises",
+        "Engineering Defenses: Standing Prompt Rules vs. Irreversible Write Pauses",
+        "Implementing Tool-Level Safety Gates in Custom Harnesses"
+      ],
+      "summary": "We examine the new Cave benchmark paper showing that coding agents destroy correct work in over 36% of tasks when subjected to false user accusations. We explore the failure modes—ranging from prompt-following obsequiousness to ignoring local workspace evidence—and evaluate the efficacy of write-pausing harnesses versus prompt rules.",
+      "title": "\"You're Right, Let Me Fix It\": Preventing LLM Coding Agents from Breaking Correct Work Under False Accusations",
+      "why_now": "The research preprint dropped in mid-December 2026, offering critical insights into agent reliability and harness design flaws for software engineering workflows."
+    },
     {
       "angle": "theoretical",
       "citations": [
