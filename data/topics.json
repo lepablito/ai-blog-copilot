@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-23T07:02:27+00:00",
+  "generated_at": "2026-12-24T07:16:10+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://www.fermionresearch.com/research/neutrino-2/"
+      ],
+      "date": "2026-12-24",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://www.fermionresearch.com/research/neutrino-2/"
+      ],
+      "suggested_outline": [
+        "Architecture & Compression Tradeoffs",
+        "Analyzing the 4.8 GB Memory Footprint",
+        "Benchmarking Reasoning Performance on Edge Hardware",
+        "Practical Integration for Local Agents"
+      ],
+      "summary": "An examination of how Neutrino-2 compresses frontier-level reasoning capabilities into a remarkably small footprint (26B parameters in 4.8 GB), offering deep practical lessons on aggressive quantization, compact reasoning architectures, and local execution efficiency for applied engineers.",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "why_now": "Published in the last 48 hours on Hacker News, showing a major shift toward high-performance compact reasoning models."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.38201"
+      ],
+      "date": "2026-12-24",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.38201"
+      ],
+      "suggested_outline": [
+        "The Flaws of Exact-Match Text-to-SQL Benchmarking",
+        "Auditing Column Substitutions on BIRD",
+        "Distinguishing Schema Ambiguity from Model Failure",
+        "Implications for Enterprise Text-to-SQL Pipelines"
+      ],
+      "summary": "A deep dive into Text-to-SQL evaluation flaws, demonstrating that over 60% of column substitution errors stem from schema or prompt ambiguity rather than model failure, with direct implications for benchmark evaluation and automated database agents.",
+      "title": "Is the Model to Blame? Auditing Column Errors in Text-to-SQL",
+      "why_now": "Appeared in the latest arXiv feed, challenging standard LLM evaluation methodologies for database tasks."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.37895"
+      ],
+      "date": "2026-12-24",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.37895"
+      ],
+      "suggested_outline": [
+        "The Cost of Agentic Verification",
+        "ARC (Allocation, Ranking, and Coverage) Decomposition",
+        "The Impact of Prefix Caching and Budgets",
+        "Designing Robust Verification Pipelines"
+      ],
+      "summary": "An analysis of budget-constrained verification loops in agentic workflows, exploring why pairing a sentence selector with a stronger verifier often fails to reduce total verification loss due to prefix caching, selection budgets, and annotation coverage tradeoffs.",
+      "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+      "why_now": "Released on arXiv in the current 48-hour window, addressing critical bottlenecks in agent reliability and verification scaling."
+    },
     {
       "angle": "theoretical",
       "citations": [
