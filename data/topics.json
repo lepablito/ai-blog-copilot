@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-24T07:16:10+00:00",
+  "generated_at": "2026-12-25T07:33:39+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.40097"
+      ],
+      "date": "2026-12-25",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.40097"
+      ],
+      "suggested_outline": [
+        "The Hidden Risks of Natural Language State Passing in Multi-Agent Systems",
+        "Measuring Information Compression and Unwarranted Claim Shifts",
+        "Commitment Framing vs. Flexibility in Inter-Agent Communication",
+        "Architectural Recommendations for Robust State Handoffs"
+      ],
+      "summary": "An analysis of multi-agent handoffs across 360 tasks, revealing how natural language working state compresses, filters, and distorts context. The study highlights that agents reverse over 32% of full-record decisions and introduce claim shifts when inheriting intermediate state.",
+      "title": "State in Plain Words: Quantifying Information Loss and Decision Reversals in LLM Agent Handoffs",
+      "why_now": "Published in the last 48 hours, providing rigorous empirical data on multi-agent architectures just as teams transition from single-agent prototypes to complex orchestration graphs."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.39825"
+      ],
+      "date": "2026-12-25",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.39825"
+      ],
+      "suggested_outline": [
+        "The Problem with LLM-Driven Memory Writers on Edge Devices",
+        "Anatomy of HandyMem: Rule-Based Ingestion and Raw Turn Storage",
+        "Cross-Encoder Reranking and Small Reader Model Integration",
+        "Power and Latency Benchmarks on Apple Silicon and Raspberry Pi"
+      ],
+      "summary": "An examination of HandyMem, an on-device memory system that eliminates LLM calls on the write path entirely. It uses rule-based date resolution, raw turn storage, cross-encoder reranking, and a tiny 1.7B reader model to run efficiently on edge hardware (Raspberry Pi 5, mobile phones) at a fraction of the power and compute cost.",
+      "title": "HandyMem: Building Low-Cost, Zero-LLM On-Device Conversational Memory Systems",
+      "why_now": "Released within the last 48 hours, providing a timely blueprint for local and edge AI engineers looking to bypass costly API-based memory extraction."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.40121"
+      ],
+      "date": "2026-12-25",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.40121"
+      ],
+      "suggested_outline": [
+        "The Operational Friction of Traditional GraphRAG",
+        "Dual-Index Architecture: Mapping Triplets to Standard Search Engines",
+        "Hybrid Retrieval Pipelines (BM25 + Dense + Reranker) for Triplet Data",
+        "Benchmarking Accuracy and Latency vs. Dedicated Graph Stores"
+      ],
+      "summary": "Exploring whether LLM-extracted (Subject, Relation, Object) triplets can be stored as a secondary index in existing text-search engines (combining BM25, dense vectors, and cross-encoder rerankers) to achieve GraphRAG-level gains without deploying dedicated graph databases or graph traversal algorithms.",
+      "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on Standard Search Engines",
+      "why_now": "Published in the last 48 hours, directly addressing production RAG operational friction and infrastructure bloat."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.40022"
+      ],
+      "date": "2026-12-25",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.40022"
+      ],
+      "suggested_outline": [
+        "The Promise and Pitfalls of LLMs in Clinical and Regulatory Domain Coding",
+        "Testing Hierarchical Resilience with Look-Alike Fictitious Codes",
+        "Mechanistic Interpretability via Activation Patching",
+        "Why Standard Safeguards and Chain-of-Thought Fail to Catch Structural Shortcuts"
+      ],
+      "summary": "A deep dive into why language models struggle with hierarchical medical codes (like ICD codes), demonstrating through activation patching that models rely primarily on coarse category-level representations rather than low-level subdivisions, which makes them dangerously accept look-alike fabricated codes.",
+      "title": "Close Enough to Be Dangerous: Mechanistic Evidence of Structural Shortcuts in Medical Coding",
+      "why_now": "Appeared in the latest arXiv feeds, offering crucial theoretical and mechanistic insights into semantic generalization failures in domain-specific LLM deployments."
+    },
     {
       "angle": "practical",
       "citations": [
