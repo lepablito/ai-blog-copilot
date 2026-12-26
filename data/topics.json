@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-25T07:33:39+00:00",
+  "generated_at": "2026-12-26T07:07:15+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      ],
+      "date": "2026-12-26",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+      ],
+      "suggested_outline": [
+        "The Frontier Alignment Tax: Why Smarter Models Act Dumber",
+        "Case Studies: Dropped SFT Data and Phantom Constraints",
+        "Diagnosing Self-Imposed Guardrails in Automated Prompt Chains",
+        "Mitigation Strategies: Rule-Purging and Intent-Anchoring"
+      ],
+      "summary": "Recent insights from Anthropic researchers (notably Sholto Douglas regarding model 5.6) highlight how frontier models become overly paranoid about rules, laws, and self-imposed constraints, leading to dropped valid data or compliance paralysis. This post analyzes the systemic alignment tax on agentic workflows and concrete prompting/state-cleansing techniques to prevent self-sabotage.",
+      "title": "Over-Compliance and Rule-Paramanoia in Advanced LLM Agents: Lessons from Anthropic 5.6",
+      "why_now": "Published within the last 48 hours, highlighting a major operational pain point for engineers deploying the latest frontier models in production pipelines."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://latent.space/p/greptile/"
+      ],
+      "date": "2026-12-26",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://latent.space/p/greptile/"
+      ],
+      "suggested_outline": [
+        "From Human Sign-Off to Autonomous PR Merging",
+        "The Failure Modes of Unsupervised AI Code Review",
+        "Designing Robust Test Gates for Machine-Merged PRs",
+        "Implications for Engineering Velocity and Team Culture"
+      ],
+      "summary": "With Greptile's customers letting autonomous agents merge pull requests directly without human intervention, code review is entering a new architectural paradigm. This post examines the reliability requirements, automated test harnesses, and security barriers required before trusting an LLM agent to merge code autonomously.",
+      "title": "Autonomous PR Mergers and the Shift Toward Continuous AI Code Review",
+      "why_now": "Released in the last 48 hours via Latent Space, capturing the bleeding edge of engineering team workflows shifting to unattended code contribution."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://latent.space/p/ainews-agent-oversight/"
+      ],
+      "date": "2026-12-26",
+      "estimated_effort": "large",
+      "sources": [
+        "https://latent.space/p/ainews-agent-oversight/"
+      ],
+      "suggested_outline": [
+        "The Recursive Supervision Problem",
+        "Comparing Oversight Paradigms: OpenAI (EIM-1) vs. Anthropic",
+        "Agent-on-Agent Auditing: Theory and Verification Limits",
+        "Building Internal Guardrails for Recursive Engineering Loops"
+      ],
+      "summary": "Supervising the agents that help build next-generation models requires novel meta-architectures for oversight. This post dives into the theoretical and practical patterns of agent-on-agent monitoring (such as OpenAI's EIM-1 framework) and how labs supervise autonomous loops at scale.",
+      "title": "Agent Oversight Architectures Across OpenAI, Anthropic, and Thinking Machines",
+      "why_now": "Covered comprehensively in recent industry roundups over the last 48 hours, detailing how leading labs solve recursive supervision."
+    },
     {
       "angle": "theoretical",
       "citations": [
