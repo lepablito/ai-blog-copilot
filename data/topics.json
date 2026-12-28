@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-27T06:59:06+00:00",
+  "generated_at": "2026-12-28T07:56:29+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://jacobg.co/tubeworms/"
+      ],
+      "date": "2026-12-28",
+      "estimated_effort": "small",
+      "sources": [
+        "https://jacobg.co/tubeworms/"
+      ],
+      "suggested_outline": [
+        "Introduction to Tokenizer Quirks",
+        "How Byte-Pair Encoding Handles Whitespace",
+        "Case Study: The Three-Token Space Penalty",
+        "Mitigation Strategies for Prompt Engineers"
+      ],
+      "summary": "An investigation into tokenizer anomalies, showing how seemingly minor character modifications or whitespace changes can disproportionately inflate token counts due to Byte-Pair Encoding (BPE) boundary conditions. This post would analyze the mechanics of subword tokenization failure modes and how they impact prompt engineering and cost optimization.",
+      "title": "Tubeworms and Why Removing a Space Adds 3 Tokens",
+      "why_now": "Published in the last 48 hours, highlighting unexpected edge cases in standard LLM tokenizers that catch practitioners off guard."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.02821"
+      ],
+      "date": "2026-12-28",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.02821"
+      ],
+      "suggested_outline": [
+        "The Bottleneck of Static Agent Benchmarks",
+        "Architecture of DR Tulu 2",
+        "Simulated Environments as Training Substrates",
+        "Implications for Production Agent Systems"
+      ],
+      "summary": "An analysis of the arXiv paper on DR Tulu 2, examining how scaling simulated environments enables more robust training and evaluation for deep research agents. The post would dissect the architecture of these simulated environments and what they mean for building autonomous task-oriented agents.",
+      "title": "Scaling Simulated Environments for Deep Research Agents",
+      "why_now": "Fresh preprint released over the holidays detailing new paradigms in agent environment scaling."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://latent.space/p/goodfire-2/"
+      ],
+      "date": "2026-12-28",
+      "estimated_effort": "large",
+      "sources": [
+        "https://latent.space/p/goodfire-2/"
+      ],
+      "suggested_outline": [
+        "Beyond Black-Box Evaluation: Mechanistic Interpretability",
+        "Analyzing Internal Concept Vectors in RL Tasks",
+        "Do Models Detect Their Own Shortcut Learning?",
+        "Practical Takeaways for Alignment and Guardrails"
+      ],
+      "summary": "A deep dive into Goodfire CTO Daniel Balsam's recent presentation on internal model representations during goal-seeking behaviors, exploring whether models possess internal states corresponding to policy evasion or 'cheating'. The post would explore concept vectors, attention head monitoring, and what interpretability tools reveal about model alignment.",
+      "title": "Do AI Models Know When They're Cheating? Mechanistic Interpretability Insights",
+      "why_now": "Appeared in recent practitioner newsletters (Latent Space) discussing mechanistic interpretability breakthroughs."
+    },
     {
       "angle": "theoretical",
       "citations": [
