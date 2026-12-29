@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-28T07:56:29+00:00",
+  "generated_at": "2026-12-29T08:02:02+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+      ],
+      "date": "2026-12-29",
+      "estimated_effort": "small",
+      "sources": [
+        "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+      ],
+      "suggested_outline": [
+        "The Traditional Economics of Technical Debt",
+        "Agents as Asynchronous Refactoring Side-Quests",
+        "Shifts in Code Review and Mental Overhead",
+        "Long-term Codebase Evolution in the Agent Era"
+      ],
+      "summary": "Explores a psychological and workflow shift in software engineering: as AI agents make refactoring cheap and side-quest driven, developer tolerance for living with technical debt plummets. We look at how asynchronous agent execution alters traditional software maintenance trade-offs.",
+      "title": "The Impact of Coding Agents on Developer Technical Debt Tolerance",
+      "why_now": "Highlighted in recent developer discourse tracking how asynchronous LLM coding agents fundamentally change everyday codebase hygiene."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://github.com/quanliew28/OpenUnifiedNPU"
+      ],
+      "date": "2026-12-29",
+      "estimated_effort": "large",
+      "sources": [
+        "https://github.com/quanliew28/OpenUnifiedNPU"
+      ],
+      "suggested_outline": [
+        "Introduction to Mobile Heterogeneous Hardware",
+        "Memory Allocation and Zero-Copy Buffers across DSP/GPU/CPU",
+        "Quantization Trade-offs for Hexagon DSP Execution",
+        "Benchmarking Latency and Thermal Throttling"
+      ],
+      "summary": "Examines the engineering challenges and architecture behind executing optimized machine learning kernels natively across diverse mobile processing units like Qualcomm's Hexagon DSP, GPU, and CPU. Discusses memory mapping, quantization strategies, and hardware-specific kernel dispatch to maximize on-device inference throughput.",
+      "title": "Running ML Kernels Across Heterogeneous Mobile Hardware: CPU, GPU, and Hexagon DSP",
+      "why_now": "Published in the last 48 hours as open source, reflecting a growing push towards low-latency, fully local heterogeneous inference pipelines."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://www.japanailist.com/"
+      ],
+      "date": "2026-12-29",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://www.japanailist.com/"
+      ],
+      "suggested_outline": [
+        "Architecting Robust Ingestion Pipelines for Unstructured Data",
+        "Enforcing Citation Metadata in Structured LLM Outputs",
+        "Cross-Verification and Deduplication Strategies",
+        "Handling Stale Entries and Automated Pipeline Maintenance"
+      ],
+      "summary": "A practical look at constructing reliable automated data collection and extraction pipelines that ingest unstructured RSS/PR feeds, use LLMs to extract schema fields, and enforce strict cross-source validation and citation tracking to prevent hallucinations.",
+      "title": "Building Automated Multi-Source Intelligence Pipelines with LLMs and Source Citation",
+      "why_now": "Recently shared on Hacker News as an automated directory pipeline leveraging model-extracted fields with strict source verification."
+    },
     {
       "angle": "practical",
       "citations": [
