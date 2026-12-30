@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-29T08:02:02+00:00",
+  "generated_at": "2026-12-30T07:47:25+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.45641"
+      ],
+      "date": "2026-12-30",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.45641"
+      ],
+      "suggested_outline": [
+        "The Illusion of Before-and-After Agent Testing",
+        "Why Stochastic Variance Destroys Single-Run Benchmarks",
+        "Quantifying False Positives and Missed Regressions",
+        "Implementing Sequential Gating for Robust Agent CI/CD"
+      ],
+      "summary": "Teams routinely evaluate prompt or tool changes by running a benchmark once before and once after. Empirical evaluations on thousands of agentic tasks show that single-run comparisons call 52-73% of do-nothing changes a regression or a gain, while missing localized task regressions. This post explores why single-run testing is statistically broken for agents and details how sequential gating on task types offers a reliable alternative.",
+      "title": "Why Single-Run Agent Benchmarking Fails (And How Sequential Gating Fixes It)",
+      "why_now": "Published in the last 48 hours, this paper provides quantitative evidence that standard CI/CD evaluation pipelines for LLM agents are prone to massive false positives."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.45785"
+      ],
+      "date": "2026-12-30",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.45785"
+      ],
+      "suggested_outline": [
+        "The Cost of Compounding Errors in Quantised Local Inference",
+        "Anatomy of BaseQuant: Tensor-Level Formatting and i-quants",
+        "Calibrating with Deployment-Specific Importance Matrices",
+        "Benchmarking KL-Divergence and Task Drift on Consumer Hardware"
+      ],
+      "summary": "Local LLM deployment relies heavily on quantisation, but naive compression introduces compounding errors that degrade agentic reasoning over multi-step workflows. BaseQuant addresses this by combining K-quants, i-quants, GPTQ, and deployment-distribution calibration to dramatically lower KL divergence from full-precision models. This post breaks down how importance matrices and tensor-level format assignment preserve local model capabilities.",
+      "title": "High-Fidelity Local Quantisation: Analyzing BaseQuant and Importance-Matrix Calibration",
+      "why_now": "Published in the last 48 hours, BaseQuant demonstrates significant KL-divergence reductions over standard quantisation suites across multiple major model families."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.45573"
+      ],
+      "date": "2026-12-30",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.45573"
+      ],
+      "suggested_outline": [
+        "The KV-Cache Allocation Dilemma in Long-Context Serving",
+        "Why Fixed Budgets Fail: Underallocation vs. Overallocation",
+        "BRACE-KV: Critical Scores and Risk-Controlled Calibration",
+        "Engineering Dynamic Cache Selection in Inference Engines"
+      ],
+      "summary": "KV-cache memory is the primary throughput bottleneck for long-context LLM inference, yet static cache budgeting either wastes memory or degrades task performance. BRACE-KV introduces a risk-controlled framework that calibrates request-specific budgets while guaranteeing that underallocation probability stays below a user-defined threshold. This post reviews the mechanics of critical score calibration and how to integrate dynamic budget selection into inference serving layers.",
+      "title": "Beyond Fixed Budgets: Risk-Controlled KV-Cache Compression with BRACE-KV",
+      "why_now": "Released within the last 48 hours, it offers a principled statistical framework to move away from rigid, static KV-cache allocation limits in production serving."
+    },
     {
       "angle": "theoretical",
       "citations": [
