@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-30T07:47:25+00:00",
+  "generated_at": "2026-12-31T07:50:51+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.47496"
+      ],
+      "date": "2026-12-31",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.47496"
+      ],
+      "suggested_outline": [
+        "The Multi-Label Inference Bottleneck",
+        "Negative-Prefixed Readout (NPR) Mechanics",
+        "Evaluating Performance across 500+ Labels",
+        "Cost vs Accuracy Tradeoffs and Threshold Calibration"
+      ],
+      "summary": "A technical look at how pre-filling answer sheets with 'label: no' allows extracting multi-label probabilities in a single forward pass without accuracy drops, cutting costs significantly for large tag sets.",
+      "title": "One-Pass Multi-Label Classification via Negative-Prefixed Readout",
+      "why_now": "Published in the last 48 hours as a paper detailing an efficient inference optimization for classification tasks."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.47240"
+      ],
+      "date": "2026-12-31",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2612.47240"
+      ],
+      "suggested_outline": [
+        "Beyond Fixed-Depth Transformers",
+        "Architecture of Looped Language Models",
+        "Adaptive-Delta Updates and Depth Distillation",
+        "Inference Efficiency and KV Caching Tradeoffs"
+      ],
+      "summary": "An analysis of hybrid recurrent-attention looped language models that allow a single model checkpoint to dynamically trade off compute and accuracy at inference time using adaptive-delta updates and depth distillation.",
+      "title": "Dory2.0: Scaling Compute via Looped Language Models and Depth Distillation",
+      "why_now": "Appeared in recent arXiv preprints, offering new insights into test-time compute scaling without expanding parameter counts."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.47637"
+      ],
+      "date": "2026-12-31",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.47637"
+      ],
+      "suggested_outline": [
+        "The Hidden Cost of Unicode Equivalence",
+        "How Tokenizers Handle Normalization Boundaries",
+        "CanonSpan Diagnostic Protocol",
+        "Best Practices for Robust Span Extraction"
+      ],
+      "summary": "An exploration of how different Unicode normalizations (NFC vs raw strings) cause silent token alignment drops and supervision loss in NER and QA, and how canonical grounding recovers lost F1.",
+      "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
+      "why_now": "Released in the latest batch of arXiv preprints, highlighting silent data corruption bugs in NLP pipelines."
+    },
     {
       "angle": "practical",
       "citations": [
