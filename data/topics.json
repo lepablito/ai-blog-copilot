@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-31T07:50:51+00:00",
+  "generated_at": "2027-01-01T08:00:23+00:00",
   "topics": [
+    {
+      "angle": "practical",
+      "citations": [
+        "https://news.ycombinator.com/item?id=51143507"
+      ],
+      "date": "2027-01-01",
+      "estimated_effort": "small",
+      "sources": [
+        "https://news.ycombinator.com/item?id=51143507"
+      ],
+      "suggested_outline": [
+        "The Friction Between Automated Safety Checks and Advanced Scientific Research",
+        "Analyzing Failure Modes in Domain-Specific Agent Prompts",
+        "Designing Fallback Handlers and Partial Report Generation",
+        "Best Practices for Balancing Compliance with Exploratory AI Workflows"
+      ],
+      "summary": "As deep research agents incorporate specialized domain workflows, overly aggressive safety classifiers often block legitimate scientific inquiry in fields like cell engineering and molecular biology. This post examines the failure modes of automated safety filters in research-augmented LLMs and discusses strategies for structuring prompts and fallback hooks to maintain productivity without violating compliance.",
+      "title": "Navigating Safety Filters in Domain-Specific Research Agents: Peptides, Cell Engineering, and mRNA",
+      "why_now": "Developer reports highlighting blocked deep research queries in biological and chemical engineering fields emerged within the last 48 hours, prompting debate on scientific agent constraints."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://github.com/openai/codex/issues/71902",
+        "https://github.com/anshghone44-dotcom/Delvy-demo"
+      ],
+      "date": "2027-01-01",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://github.com/openai/codex/issues/71902",
+        "https://github.com/anshghone44-dotcom/Delvy-demo"
+      ],
+      "suggested_outline": [
+        "The Silent Egress Problem in Coding Agents",
+        "Auditing Local IDE Telemetry and Git Diff Flow",
+        "Building a Local-First MCP Gate with Zero Source-Code Egress",
+        "Enforcing Test Integrity and Pre-PR Review Locally"
+      ],
+      "summary": "Recent disclosures and bug reports concerning tools like Codex and Claude Code sending diffs or data to external vendors highlight the urgent need for local MCP (Model Context Protocol) gates and telemetry scrubbing. This post outlines how applied engineers can build local-first proxy gates to intercept, sanitize, and audit all data leaving their IDE before it reaches any cloud-based agentic infrastructure.",
+      "title": "Mitigating Data Egress and Privacy Risks in Agentic Coding Tools: Lessons from Codex and Claude Code",
+      "why_now": "Recent issue tracker disclosures regarding raw Git diff transmission and local MCP gate prototypes have surfaced in the last 48 hours, raising developer awareness around agent data privacy."
+    },
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2606.19317"
+      ],
+      "date": "2027-01-01",
+      "estimated_effort": "large",
+      "sources": [
+        "https://arxiv.org/abs/2606.19317"
+      ],
+      "suggested_outline": [
+        "The Interpretability Bottleneck in Multi-Head Attention",
+        "Mapping Attention Weights to Symbolic Rules via Program Synthesis",
+        "Case Study: Extracting Routing Logic from Transformer Layers",
+        "Implications for Mechanistic Interpretability and Model Debugging"
+      ],
+      "summary": "Understanding transformer attention layers remains an interpretive challenge. This post explores recent work on applying program synthesis to explain attention heads, translating weight matrices and activation patterns into readable symbolic programs that reveal routing logic.",
+      "title": "Explaining Attention Mechanisms via Program Synthesis",
+      "why_now": "Recent discussions and preprints touching on interpretable AI through program synthesis have gained traction among researchers seeking mechanistic explanations for transformer components."
+    },
     {
       "angle": "practical",
       "citations": [
