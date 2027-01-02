@@ -1,6 +1,67 @@
 {
-  "generated_at": "2027-01-01T08:00:23+00:00",
+  "generated_at": "2027-01-02T07:39:05+00:00",
   "topics": [
+    {
+      "angle": "theoretical",
+      "citations": [
+        "https://arxiv.org/abs/2612.49216"
+      ],
+      "date": "2027-01-02",
+      "estimated_effort": "small",
+      "sources": [
+        "https://arxiv.org/abs/2612.49216"
+      ],
+      "suggested_outline": [
+        "The Hidden Cost of the LM-Head in Small Language Models",
+        "Why Independent Turn Processing Misses Temporal Locality",
+        "SLMCoach Architecture: Context-Adaptive Caching and Cross-Turn Reuse",
+        "Memory Footprint vs. Accuracy Trade-offs on Edge Hardware"
+      ],
+      "summary": "Small language models (SLMs) on edge devices face heavy memory and data-movement bottlenecks due to the vocabulary-dependent language modeling head (LM-head). SLMCoach introduces a context-adaptive framework that exploits temporal locality across dialogue turns to selectively retain LM-head rows in a budget-constrained cache, cutting LM-head memory footprint dramatically without sacrificing multi-turn quality.",
+      "title": "SLMCoach: Cross-Turn LM-Head Caching for Efficient Multi-Turn SLM Inference",
+      "why_now": "Recent developments in local LLM deployments highlight the LM-head as a dominant memory bottleneck during interactive multi-turn dialogue, making this caching strategy highly timely."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.49391"
+      ],
+      "date": "2027-01-02",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.49391"
+      ],
+      "suggested_outline": [
+        "The Limitations of Mean Squared Error Policies in UI Automation",
+        "Diffusion Models as Behavior-Cloning Policies for Mouse Dynamics",
+        "Mitigating Jitter: Clean-Action Sampling and Action Chunking",
+        "Navigating Goodhart's Law: Designing Realistic Interaction Agents"
+      ],
+      "summary": "Behavior-cloning policies using diffusion models capture the rich variety of human movement but often suffer from uncharacteristic jitter. This paper explores balancing trajectory realism and deterministic control via clean-action-clipped samplers, action chunking, and noise re-injection parameters, offering lessons for bot detection and complex UI automation agents.",
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking, and Noise Control",
+      "why_now": "As browser automation and GUI-navigating agents become more prevalent, replicating human-like interaction dynamics without falling into Goodhart's law pitfalls is a pressing operational problem."
+    },
+    {
+      "angle": "practical",
+      "citations": [
+        "https://arxiv.org/abs/2612.49335"
+      ],
+      "date": "2027-01-02",
+      "estimated_effort": "medium",
+      "sources": [
+        "https://arxiv.org/abs/2612.49335"
+      ],
+      "suggested_outline": [
+        "The Edge Deployment Bottleneck for Tool-Using Agents",
+        "Anatomy of Assayer: Six-Layer Compilation Passes",
+        "Statistical Release Gates vs. Traditional Benchmarks",
+        "Empirical Results: Preserving Task Success While Slashing Latency",
+        "Implementing Guardrails and Provenance Audits in Production"
+      ],
+      "summary": "Deploying tool-using LLM agents on resource-constrained edge devices typically introduces severe behavioral regressions that cannot be caught by perplexity or basic throughput metrics. The 'Assayer' framework proposes an agent compiler with passes spanning control flow, prompts, weights, and decoders, coupled with a rigorous statistical release gate enforcing non-inferiority on tasks and zero-tolerance on prohibited writes.",
+      "title": "Assayer: Compiling Tool-Using LLM Agents for Edge Devices via Statistical Release Gates",
+      "why_now": "Published in the latest arXiv batch (Dec 2026 / Jan 2027), this paper addresses a critical production engineering gap: moving multi-step, tool-calling agents from cloud clusters to edge devices safely."
+    },
     {
       "angle": "practical",
       "citations": [
